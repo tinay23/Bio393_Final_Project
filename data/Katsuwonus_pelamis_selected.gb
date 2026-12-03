@@ -1,0 +1,590 @@
+LOCUS       HM389723                 655 bp    DNA     linear   VRT 01-NOV-2021
+DEFINITION  Katsuwonus pelamis voucher MFLIV1846 cytochrome oxidase subunit 1
+            (COI) gene, partial cds; mitochondrial.
+ACCESSION   HM389723
+VERSION     HM389723.1
+DBLINK      Project: 37833
+KEYWORDS    BARCODE.
+SOURCE      mitochondrion Katsuwonus pelamis (skipjack tuna)
+  ORGANISM  Katsuwonus pelamis
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Actinopterygii; Neopterygii; Teleostei; Neoteleostei;
+            Acanthomorphata; Pelagiaria; Scombriformes; Scombridae; Katsuwonus.
+REFERENCE   1  (bases 1 to 655)
+  CONSRTM   International Barcode of Life (iBOL)
+  TITLE     iBOL Data Release
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 655)
+  CONSRTM   International Barcode of Life (iBOL)
+  TITLE     Direct Submission
+  JOURNAL   Submitted (01-JUN-2010) Biodiversity Institute of Ontario,
+            University of Guelph, 50 Stone Rd West, Guelph, Ontario N1G2W1,
+            Canada
+COMMENT     ##International Barcode of Life (iBOL)Data-START##
+            Barcode Index Number :: BOLD:AAA5421
+            Order Assignment     :: Perciformes
+            iBOL Working Group   :: iBOL:WG1.1
+            iBOL Release Status  :: Phase 2
+            ##International Barcode of Life (iBOL)Data-END##
+FEATURES             Location/Qualifiers
+     source          1..655
+                     /organism="Katsuwonus pelamis"
+                     /organelle="mitochondrion"
+                     /mol_type="genomic DNA"
+                     /specimen_voucher="MFLIV1846"
+                     /db_xref="BOLD:MFLIV705-09.COI-5P"
+                     /db_xref="taxon:8226"
+                     /geo_loc_name="Mexico"
+                     /lat_lon="16.566 N 87.982 W"
+                     /collection_date="27-Jan-2007"
+                     /collected_by="Ivan Castellanos & Uriel Ordonez"
+                     /PCR_primers="fwd_seq:
+                     tgtaaaacgacggccagtcaaccaaccacaaagacattggcac, rev_seq:
+                     caggaaacagctatgacacttcagggtgaccgaagaatcagaa"
+                     /PCR_primers="fwd_seq:
+                     tgtaaaacgacggccagtcgactaatcataaagatatcggcac, rev_seq:
+                     caggaaacagctatgacacctcagggtgtccgaaraaycaraa"
+     gene            <1..>655
+                     /gene="COI"
+     CDS             <1..>655
+                     /gene="COI"
+                     /codon_start=2
+                     /transl_table=2
+                     /product="cytochrome oxidase subunit 1"
+                     /protein_id="ADJ36005.1"
+                     /translation="LYLVFGAWAGMVGTALSLLIRAELSQPGALLGDDQIYNVIVTAH
+                     AFVMIFFMVMPIMIGGFGNWLIPLMIGAPDMAFPRMNNMSFWLLPPSFLLLLASSGVE
+                     AGAGTGWTVYPPLAGNLAHAGASVDLTIFSLHLAGVSSILGAINFITTIINMKPAAIS
+                     QYQTPLFVWAVLITAVLLLLSLPVLAAGITMLLTDRNLNTTFFDPAGGGDPILYQHLF
+                     "
+ORIGIN      
+        1 cctttatcta gtattcggtg catgagctgg tatagttggc acggccttaa gcttgctcat
+       61 ccgagctgaa ctaagccaac caggtgccct tcttggggac gaccagatct acaatgtaat
+      121 cgttacggcc catgccttcg taatgatttt ctttatagta atgccaatta tgattggagg
+      181 gtttggaaac tgactcatcc ctctaatgat cggggctcca gacatggcat tccctcgaat
+      241 gaacaacatg agcttctgac ttcttcctcc atctttcctt ctactactag cttcttcagg
+      301 agttgaagct ggtgctggaa caggttgaac agtttaccct ccccttgccg gtaacctggc
+      361 tcacgccgga gcatctgttg acctaactat tttctcccta catcttgcag gtgtttcttc
+      421 aattcttgga gcaattaatt ttattacaac aattattaac atgaaacctg ccgctatctc
+      481 ccaataccaa acccctctgt tcgtatgagc cgtcctaatt acagctgtcc ttcttcttct
+      541 gtcacttcca gttcttgccg ctggcattac aatgcttctg acagaccgaa acctgaatac
+      601 aaccttcttc gaccctgcag gtggaggaga cccaattctt taccaacacc tattc
+//
+
+LOCUS       HM389665                 652 bp    DNA     linear   VRT 01-NOV-2021
+DEFINITION  Katsuwonus pelamis voucher MFLIV2236 cytochrome oxidase subunit 1
+            (COI) gene, partial cds; mitochondrial.
+ACCESSION   HM389665
+VERSION     HM389665.1
+DBLINK      Project: 37833
+KEYWORDS    BARCODE.
+SOURCE      mitochondrion Katsuwonus pelamis (skipjack tuna)
+  ORGANISM  Katsuwonus pelamis
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Actinopterygii; Neopterygii; Teleostei; Neoteleostei;
+            Acanthomorphata; Pelagiaria; Scombriformes; Scombridae; Katsuwonus.
+REFERENCE   1  (bases 1 to 652)
+  CONSRTM   International Barcode of Life (iBOL)
+  TITLE     iBOL Data Release
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 652)
+  CONSRTM   International Barcode of Life (iBOL)
+  TITLE     Direct Submission
+  JOURNAL   Submitted (01-JUN-2010) Biodiversity Institute of Ontario,
+            University of Guelph, 50 Stone Rd West, Guelph, Ontario N1G2W1,
+            Canada
+COMMENT     ##International Barcode of Life (iBOL)Data-START##
+            Barcode Index Number :: BOLD:AAA5421
+            Order Assignment     :: Perciformes
+            iBOL Working Group   :: iBOL:WG1.1
+            iBOL Release Status  :: Phase 2
+            ##International Barcode of Life (iBOL)Data-END##
+FEATURES             Location/Qualifiers
+     source          1..652
+                     /organism="Katsuwonus pelamis"
+                     /organelle="mitochondrion"
+                     /mol_type="genomic DNA"
+                     /specimen_voucher="MFLIV2236"
+                     /db_xref="BOLD:MFLIV624-09.COI-5P"
+                     /db_xref="taxon:8226"
+                     /geo_loc_name="Mexico"
+                     /lat_lon="21.7452 N 86.025 W"
+                     /collection_date="18-Mar-2006"
+                     /collected_by="Estrella Malca"
+                     /PCR_primers="fwd_seq:
+                     tgtaaaacgacggccagtcaaccaaccacaaagacattggcac, rev_seq:
+                     caggaaacagctatgacacttcagggtgaccgaagaatcagaa"
+                     /PCR_primers="fwd_seq:
+                     tgtaaaacgacggccagtcgactaatcataaagatatcggcac, rev_seq:
+                     caggaaacagctatgacacctcagggtgtccgaaraaycaraa"
+     gene            <1..>652
+                     /gene="COI"
+     CDS             <1..>652
+                     /gene="COI"
+                     /codon_start=2
+                     /transl_table=2
+                     /product="cytochrome oxidase subunit 1"
+                     /protein_id="ADJ35947.1"
+                     /translation="LYLVFGAWAGMVGTALSLLIRAELSQPGALLGDDQIYNVIVTAH
+                     AFVMIFFMVMPIMIGGFGNWLIPLMIGAPDMAFPRMNNMSFWLLPPSFLLLLASSGVE
+                     AGAGTGWTVYPPLAGNLAHAGASVDLTIFSLHLAGVSSILGAINFITTIINMKPAAIS
+                     QYQTPLFVWAVLITAVLLLLSLPVLAAGITMLLTDRNLNTTFFDPAGGGDPILYQHL"
+ORIGIN      
+        1 cctttatcta gtattcggtg catgagctgg tatagttggc acggccttaa gcttgctcat
+       61 ccgagctgaa ctaagccaac caggtgccct tcttggggac gaccagatct acaatgtaat
+      121 cgttacggcc catgccttcg taatgatttt ctttatagta atgccaatta tgattggagg
+      181 gtttggaaac tgactcatcc ctctaatgat cggggctcca gacatggcat tccctcgaat
+      241 gaacaacatg agcttctgac ttcttcctcc atctttcctt ctactactag cttcttcagg
+      301 agttgaagct ggtgctggaa caggttgaac agtttaccct ccccttgccg gtaacctggc
+      361 tcacgccgga gcatctgttg acctaactat tttctcccta catcttgcag gtgtttcttc
+      421 aattcttgga gcaattaatt ttattacaac aattattaac atgaaacctg ccgctatctc
+      481 ccagtaccaa actcctctgt tcgtatgagc cgtcctaatt acagctgtcc ttcttcttct
+      541 gtcacttcca gttcttgccg ctggcattac aatgcttctg acagaccgaa acctgaatac
+      601 aaccttcttc gaccctgcag gtggaggaga cccaattctt taccaacacc ta
+//
+
+LOCUS       HM389663                 652 bp    DNA     linear   VRT 01-NOV-2021
+DEFINITION  Katsuwonus pelamis voucher MFLIV2234 cytochrome oxidase subunit 1
+            (COI) gene, partial cds; mitochondrial.
+ACCESSION   HM389663
+VERSION     HM389663.1
+DBLINK      Project: 37833
+KEYWORDS    BARCODE.
+SOURCE      mitochondrion Katsuwonus pelamis (skipjack tuna)
+  ORGANISM  Katsuwonus pelamis
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Actinopterygii; Neopterygii; Teleostei; Neoteleostei;
+            Acanthomorphata; Pelagiaria; Scombriformes; Scombridae; Katsuwonus.
+REFERENCE   1  (bases 1 to 652)
+  CONSRTM   International Barcode of Life (iBOL)
+  TITLE     iBOL Data Release
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 652)
+  CONSRTM   International Barcode of Life (iBOL)
+  TITLE     Direct Submission
+  JOURNAL   Submitted (01-JUN-2010) Biodiversity Institute of Ontario,
+            University of Guelph, 50 Stone Rd West, Guelph, Ontario N1G2W1,
+            Canada
+COMMENT     ##International Barcode of Life (iBOL)Data-START##
+            Barcode Index Number :: BOLD:AAA5421
+            Order Assignment     :: Perciformes
+            iBOL Working Group   :: iBOL:WG1.1
+            iBOL Release Status  :: Phase 2
+            ##International Barcode of Life (iBOL)Data-END##
+FEATURES             Location/Qualifiers
+     source          1..652
+                     /organism="Katsuwonus pelamis"
+                     /organelle="mitochondrion"
+                     /mol_type="genomic DNA"
+                     /specimen_voucher="MFLIV2234"
+                     /db_xref="BOLD:MFLIV622-09.COI-5P"
+                     /db_xref="taxon:8226"
+                     /geo_loc_name="Mexico"
+                     /lat_lon="21.7452 N 85.712 W"
+                     /collection_date="18-Mar-2006"
+                     /collected_by="Estrella Malca"
+                     /PCR_primers="fwd_seq:
+                     tgtaaaacgacggccagtcaaccaaccacaaagacattggcac, rev_seq:
+                     caggaaacagctatgacacttcagggtgaccgaagaatcagaa"
+                     /PCR_primers="fwd_seq:
+                     tgtaaaacgacggccagtcgactaatcataaagatatcggcac, rev_seq:
+                     caggaaacagctatgacacctcagggtgtccgaaraaycaraa"
+     gene            <1..>652
+                     /gene="COI"
+     CDS             <1..>652
+                     /gene="COI"
+                     /codon_start=2
+                     /transl_table=2
+                     /product="cytochrome oxidase subunit 1"
+                     /protein_id="ADJ35945.1"
+                     /translation="LYLVFGAWAGMVGTALSLLIRAELSQPGALLGDDQIYNVIVTAH
+                     AFVMIFFMVMPIMIGGFGNWLIPLMIGAPDMAFPRMNNMSFWLLPPSFLLLLASSGVE
+                     AGAGTGWTVYPPLAGNLAHAGASVDLTIFSLHLAGVSSILGAINFITTIINMKPAAIS
+                     QYQTPLFVWAVLITAVLLLLSLPVLAAGITMLLTDRNLNTTFFDPAGGGDPILYQHL"
+ORIGIN      
+        1 cctttatcta gtattcggtg catgagctgg tatagttggc acggccttaa gcttgctcat
+       61 ccgagctgaa ctaagccaac caggtgccct tcttggggac gaccagatct acaatgtaat
+      121 cgttacggcc catgccttcg taatgatttt ctttatagta atgccaatta tgattggagg
+      181 gtttggaaac tgactcatcc ctctaatgat cggagctcca gacatggcat tccctcgaat
+      241 gaacaacatg agcttctgac ttcttcctcc atctttcctt ctactactag cttcttcagg
+      301 agttgaagct ggtgctggaa caggttgaac agtttaccct ccccttgccg gtaacctggc
+      361 tcacgccgga gcatctgttg acctaactat tttctccctc catcttgcag gtgtttcttc
+      421 aattcttgga gcaattaatt ttattacaac aattattaac atgaaacctg ccgctatctc
+      481 ccaataccaa actcctctgt tcgtatgagc cgtcctaatt acagctgtcc ttcttcttct
+      541 gtcacttcca gttcttgccg ctggcattac aatgcttctg acagaccgaa acctgaatac
+      601 aaccttcttc gaccctgcag gtggaggaga cccaattctt taccaacacc tg
+//
+
+LOCUS       HM389659                 652 bp    DNA     linear   VRT 01-NOV-2021
+DEFINITION  Katsuwonus pelamis voucher MFLIV2229 cytochrome oxidase subunit 1
+            (COI) gene, partial cds; mitochondrial.
+ACCESSION   HM389659
+VERSION     HM389659.1
+DBLINK      Project: 37833
+KEYWORDS    BARCODE.
+SOURCE      mitochondrion Katsuwonus pelamis (skipjack tuna)
+  ORGANISM  Katsuwonus pelamis
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Actinopterygii; Neopterygii; Teleostei; Neoteleostei;
+            Acanthomorphata; Pelagiaria; Scombriformes; Scombridae; Katsuwonus.
+REFERENCE   1  (bases 1 to 652)
+  CONSRTM   International Barcode of Life (iBOL)
+  TITLE     iBOL Data Release
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 652)
+  CONSRTM   International Barcode of Life (iBOL)
+  TITLE     Direct Submission
+  JOURNAL   Submitted (01-JUN-2010) Biodiversity Institute of Ontario,
+            University of Guelph, 50 Stone Rd West, Guelph, Ontario N1G2W1,
+            Canada
+COMMENT     ##International Barcode of Life (iBOL)Data-START##
+            Barcode Index Number :: BOLD:AAA5421
+            Order Assignment     :: Perciformes
+            iBOL Working Group   :: iBOL:WG1.1
+            iBOL Release Status  :: Phase 2
+            ##International Barcode of Life (iBOL)Data-END##
+FEATURES             Location/Qualifiers
+     source          1..652
+                     /organism="Katsuwonus pelamis"
+                     /organelle="mitochondrion"
+                     /mol_type="genomic DNA"
+                     /specimen_voucher="MFLIV2229"
+                     /db_xref="BOLD:MFLIV617-09.COI-5P"
+                     /db_xref="taxon:8226"
+                     /geo_loc_name="Mexico"
+                     /lat_lon="18.5975 N 87.6077 W"
+                     /collection_date="28-Mar-2006"
+                     /collected_by="Estrella Malca"
+                     /PCR_primers="fwd_seq:
+                     tgtaaaacgacggccagtcaaccaaccacaaagacattggcac, rev_seq:
+                     caggaaacagctatgacacttcagggtgaccgaagaatcagaa"
+                     /PCR_primers="fwd_seq:
+                     tgtaaaacgacggccagtcgactaatcataaagatatcggcac, rev_seq:
+                     caggaaacagctatgacacctcagggtgtccgaaraaycaraa"
+     gene            <1..>652
+                     /gene="COI"
+     CDS             <1..>652
+                     /gene="COI"
+                     /codon_start=2
+                     /transl_table=2
+                     /product="cytochrome oxidase subunit 1"
+                     /protein_id="ADJ35941.1"
+                     /translation="LYLVFGAWAGMVGTALSLLIRAELSQPGALLGDDQIYNVIVTAH
+                     AFVMIFFMVMPIMIGGFGNWLIPLMIGAPDMAFPRMNNMSFWLLPPSFLLLLASSGVE
+                     AGAGTGWTVYPPLAGNLAHAGASVDLTIFSLHLAGVSSILGAINFITTIINMKPAAIS
+                     QYQTPLFVWAVLITAVLLLLSLPVLAAGITMLLTDRNLNTTFFDPAGGGDPILYQHL"
+ORIGIN      
+        1 cctttatcta gtattcggtg catgagctgg tatagttggc acggccttaa gcttgctcat
+       61 ccgagctgaa ctaagccaac caggtgccct tcttggggac gaccagatct acaatgtaat
+      121 cgttacggcc catgccttcg taatgatttt ctttatagta atgccaatta tgattggagg
+      181 gtttggaaac tgactcatcc ctctaatgat cggggctcca gacatggcat tccctcgaat
+      241 gaacaacatg agcttctgac ttcttcctcc atctttcctt ctactactag cttcttcagg
+      301 agttgaagct ggtgctggaa caggttgaac agtttaccct ccccttgctg gtaacctggc
+      361 tcacgccgga gcatctgttg acctaactat tttctcccta catcttgcag gtgtttcttc
+      421 aattcttgga gcaattaatt ttattacaac aattattaac atgaaacctg ccgctatctc
+      481 ccaataccaa actcctctgt tcgtatgagc cgtcctaatt acagctgtcc ttcttcttct
+      541 gtcacttcca gttcttgccg ctggcattac aatgcttctg acagaccgaa acctgaatac
+      601 aaccttcttc gaccctgcag gtggaggaga cccaattctt taccaacacc ta
+//
+
+LOCUS       HM389656                 652 bp    DNA     linear   VRT 01-NOV-2021
+DEFINITION  Katsuwonus pelamis voucher MFLIV2226 cytochrome oxidase subunit 1
+            (COI) gene, partial cds; mitochondrial.
+ACCESSION   HM389656
+VERSION     HM389656.1
+DBLINK      Project: 37833
+KEYWORDS    BARCODE.
+SOURCE      mitochondrion Katsuwonus pelamis (skipjack tuna)
+  ORGANISM  Katsuwonus pelamis
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Actinopterygii; Neopterygii; Teleostei; Neoteleostei;
+            Acanthomorphata; Pelagiaria; Scombriformes; Scombridae; Katsuwonus.
+REFERENCE   1  (bases 1 to 652)
+  CONSRTM   International Barcode of Life (iBOL)
+  TITLE     iBOL Data Release
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 652)
+  CONSRTM   International Barcode of Life (iBOL)
+  TITLE     Direct Submission
+  JOURNAL   Submitted (01-JUN-2010) Biodiversity Institute of Ontario,
+            University of Guelph, 50 Stone Rd West, Guelph, Ontario N1G2W1,
+            Canada
+COMMENT     ##International Barcode of Life (iBOL)Data-START##
+            Barcode Index Number :: BOLD:AAA5421
+            Order Assignment     :: Perciformes
+            iBOL Working Group   :: iBOL:WG1.1
+            iBOL Release Status  :: Phase 2
+            ##International Barcode of Life (iBOL)Data-END##
+FEATURES             Location/Qualifiers
+     source          1..652
+                     /organism="Katsuwonus pelamis"
+                     /organelle="mitochondrion"
+                     /mol_type="genomic DNA"
+                     /specimen_voucher="MFLIV2226"
+                     /db_xref="BOLD:MFLIV614-09.COI-5P"
+                     /db_xref="taxon:8226"
+                     /geo_loc_name="Mexico"
+                     /lat_lon="18.5843 N 87.5124 W"
+                     /collection_date="28-Mar-2006"
+                     /collected_by="Ivan Castellanos & Uriel Ordonez"
+                     /PCR_primers="fwd_seq:
+                     tgtaaaacgacggccagtcaaccaaccacaaagacattggcac, rev_seq:
+                     caggaaacagctatgacacttcagggtgaccgaagaatcagaa"
+                     /PCR_primers="fwd_seq:
+                     tgtaaaacgacggccagtcgactaatcataaagatatcggcac, rev_seq:
+                     caggaaacagctatgacacctcagggtgtccgaaraaycaraa"
+     gene            <1..>652
+                     /gene="COI"
+     CDS             <1..>652
+                     /gene="COI"
+                     /codon_start=2
+                     /transl_table=2
+                     /product="cytochrome oxidase subunit 1"
+                     /protein_id="ADJ35938.1"
+                     /translation="LYLVFGAWAGMVGTALSLLIRAELSQPGALLGDDQIYNVIVTAH
+                     AFVMIFFMVMPIMIGGFGNWLIPLMIGAPDMAFPRMNNMSFWLLPPSFLLLLASSGVE
+                     AGAGTGWTVYPPLAGNLAHAGASVDLTIFSLHLAGVSSILGAINFITTIINMKPAAIS
+                     QYQTPLFVWAVLITAVLLLLSLPVLAAGITMLLTDRNLNTTFFDPAGGGDPILYQHL"
+ORIGIN      
+        1 cctttatcta gtattcggtg catgagctgg tatagttggc acggccttaa gcttgctcat
+       61 ccgagctgaa ctaagccaac caggtgccct tcttggggac gaccagatct acaatgtaat
+      121 cgttacggcc catgccttcg taatgatttt ctttatagta atgccaatta tgattggagg
+      181 gtttggaaac tgactcatcc ctctaatgat cggggcccca gacatggcat tccctcgaat
+      241 gaacaacatg agcttctgac ttcttcctcc atctttcctt ctactactag cttcttcagg
+      301 agttgaagct ggtgctggaa caggttgaac agtttaccct ccccttgccg gtaacctggc
+      361 tcacgccgga gcctctgttg acctaactat tttctccctt catcttgcag gtgtttcttc
+      421 aattcttgga gcaattaatt ttattacaac aattattaac atgaaacctg ccgctatctc
+      481 ccaataccaa actcctctgt tcgtatgagc cgtcctaatt acagctgtcc ttcttcttct
+      541 gtcacttcca gttcttgccg ctggcattac aatgcttctg acagaccgaa acctgaatac
+      601 aaccttcttc gaccctgcag gtggaggaga cccaattctt taccaacacc ta
+//
+
+LOCUS       HM389654                 652 bp    DNA     linear   VRT 01-NOV-2021
+DEFINITION  Katsuwonus pelamis voucher MFLIV2221 cytochrome oxidase subunit 1
+            (COI) gene, partial cds; mitochondrial.
+ACCESSION   HM389654
+VERSION     HM389654.1
+DBLINK      Project: 37833
+KEYWORDS    BARCODE.
+SOURCE      mitochondrion Katsuwonus pelamis (skipjack tuna)
+  ORGANISM  Katsuwonus pelamis
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Actinopterygii; Neopterygii; Teleostei; Neoteleostei;
+            Acanthomorphata; Pelagiaria; Scombriformes; Scombridae; Katsuwonus.
+REFERENCE   1  (bases 1 to 652)
+  CONSRTM   International Barcode of Life (iBOL)
+  TITLE     iBOL Data Release
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 652)
+  CONSRTM   International Barcode of Life (iBOL)
+  TITLE     Direct Submission
+  JOURNAL   Submitted (01-JUN-2010) Biodiversity Institute of Ontario,
+            University of Guelph, 50 Stone Rd West, Guelph, Ontario N1G2W1,
+            Canada
+COMMENT     ##International Barcode of Life (iBOL)Data-START##
+            Barcode Index Number :: BOLD:AAA5421
+            Order Assignment     :: Perciformes
+            iBOL Working Group   :: iBOL:WG1.1
+            iBOL Release Status  :: Phase 2
+            ##International Barcode of Life (iBOL)Data-END##
+FEATURES             Location/Qualifiers
+     source          1..652
+                     /organism="Katsuwonus pelamis"
+                     /organelle="mitochondrion"
+                     /mol_type="genomic DNA"
+                     /specimen_voucher="MFLIV2221"
+                     /db_xref="BOLD:MFLIV609-09.COI-5P"
+                     /db_xref="taxon:8226"
+                     /geo_loc_name="Mexico"
+                     /lat_lon="18.7152 N 87.445 W"
+                     /collection_date="27-Mar-2006"
+                     /collected_by="Ivan Castellanos & Uriel Ordonez"
+                     /PCR_primers="fwd_seq:
+                     tgtaaaacgacggccagtcaaccaaccacaaagacattggcac, rev_seq:
+                     caggaaacagctatgacacttcagggtgaccgaagaatcagaa"
+                     /PCR_primers="fwd_seq:
+                     tgtaaaacgacggccagtcgactaatcataaagatatcggcac, rev_seq:
+                     caggaaacagctatgacacctcagggtgtccgaaraaycaraa"
+     gene            <1..>652
+                     /gene="COI"
+     CDS             <1..>652
+                     /gene="COI"
+                     /codon_start=2
+                     /transl_table=2
+                     /product="cytochrome oxidase subunit 1"
+                     /protein_id="ADJ35936.1"
+                     /translation="LYLVFGAWAGMVGTALSLLIRAELSQPGALLGDDQIYNVIVTAH
+                     AFVMIFFMVMPIMIGGFGNWLIPLMIGAPDMAFPRMNNMSFWLLPPSFLLLLASSGVE
+                     AGAGTGWTVYPPLAGNLAHAGASVDLTIFSLHLAGVSSILGAINFITTIINMKPAAIS
+                     QYQTPLFVWAVLITAVLLLLSLPVLAAGITMLLTDRNLNTTFFDPAGGGDPILYQHL"
+ORIGIN      
+        1 cctttatcta gtattcggtg catgagctgg tatagttggc acggccttaa gcttgctcat
+       61 ccgagctgaa ctaagccaac caggtgccct tcttggggac gaccagatct acaatgtaat
+      121 cgttacggcc catgccttcg taatgatttt ctttatagta atgccaatta tgattggagg
+      181 gtttggaaac tgactcatcc ctctaatgat cggggctcca gacatggcat tccctcgaat
+      241 gaacaacatg agcttctgac ttcttcctcc atctttcctt ctactactag cttcttcagg
+      301 agttgaagct ggtgctggaa caggttgaac agtttaccct ccccttgccg gtaacctggc
+      361 tcacgccgga gcatctgttg acctgactat tttctctcta catcttgcag gtgtttcttc
+      421 aattcttgga gcaattaatt ttattacaac aattattaac atgaaacctg ccgctatctc
+      481 ccaataccaa actcctctgt tcgtatgagc cgtcctaatt acagctgtcc ttcttcttct
+      541 gtcacttcca gttcttgccg ctggcattac aatgcttctg acagaccgaa acctgaatac
+      601 aaccttcttc gaccctgcag gtggaggaga cccaattctt taccaacacc ta
+//
+
+LOCUS       HM389553                 616 bp    DNA     linear   VRT 01-NOV-2021
+DEFINITION  Katsuwonus pelamis voucher MFLIV2069 cytochrome oxidase subunit 1
+            (COI) gene, partial cds; mitochondrial.
+ACCESSION   HM389553
+VERSION     HM389553.1
+DBLINK      Project: 37833
+KEYWORDS    BARCODE.
+SOURCE      mitochondrion Katsuwonus pelamis (skipjack tuna)
+  ORGANISM  Katsuwonus pelamis
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Actinopterygii; Neopterygii; Teleostei; Neoteleostei;
+            Acanthomorphata; Pelagiaria; Scombriformes; Scombridae; Katsuwonus.
+REFERENCE   1  (bases 1 to 616)
+  CONSRTM   International Barcode of Life (iBOL)
+  TITLE     iBOL Data Release
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 616)
+  CONSRTM   International Barcode of Life (iBOL)
+  TITLE     Direct Submission
+  JOURNAL   Submitted (01-JUN-2010) Biodiversity Institute of Ontario,
+            University of Guelph, 50 Stone Rd West, Guelph, Ontario N1G2W1,
+            Canada
+COMMENT     ##International Barcode of Life (iBOL)Data-START##
+            Barcode Index Number :: BOLD:AAA5421
+            Order Assignment     :: Perciformes
+            iBOL Working Group   :: iBOL:WG1.1
+            iBOL Release Status  :: Phase 2
+            ##International Barcode of Life (iBOL)Data-END##
+FEATURES             Location/Qualifiers
+     source          1..616
+                     /organism="Katsuwonus pelamis"
+                     /organelle="mitochondrion"
+                     /mol_type="genomic DNA"
+                     /specimen_voucher="MFLIV2069"
+                     /db_xref="BOLD:MFLIV458-09.COI-5P"
+                     /db_xref="taxon:8226"
+                     /geo_loc_name="Mexico"
+                     /lat_lon="20.233 N 87.183 W"
+                     /collection_date="21-Mar-2006"
+                     /collected_by="Estrella Malca"
+                     /PCR_primers="fwd_seq:
+                     tgtaaaacgacggccagtcaaccaaccacaaagacattggcac, rev_seq:
+                     caggaaacagctatgacacttcagggtgaccgaagaatcagaa"
+                     /PCR_primers="fwd_seq:
+                     tgtaaaacgacggccagtcgactaatcataaagatatcggcac, rev_seq:
+                     caggaaacagctatgacacctcagggtgtccgaaraaycaraa"
+     gene            <1..>616
+                     /gene="COI"
+     CDS             <1..>616
+                     /gene="COI"
+                     /codon_start=1
+                     /transl_table=2
+                     /product="cytochrome oxidase subunit 1"
+                     /protein_id="ADJ32888.1"
+                     /translation="FGAWAGMVGTALSLLIRAELSQPGALLGDDQIYNVIVTAHAFVM
+                     IFFMVMPIMIGGFGNWLIPLMIGAPDMAFPRMNNMSFWLLPPSFLLLLASSGVEAGAG
+                     TGWTVYPPLAGNLAHAGASVDLTIFSLHLAGVSSILGAINFITTIINMKPAAISQYQT
+                     PLFVWAVLITAVLLLLSLPVLAAGITMLLTDRNLNTTFFDPAGGG"
+ORIGIN      
+        1 ttcggtgcat gagctggtat agttggcacg gccttaagct tgctcatccg agctgaacta
+       61 agccaaccag gtgcccttct tggggacgac cagatctaca atgtaatcgt tacggcccat
+      121 gccttcgtaa tgattttctt tatagtaatg ccaattatga ttggagggtt tggaaactga
+      181 ctcatccctc taatgatcgg ggctccagac atggcattcc ctcgaatgaa caacatgagc
+      241 ttctgacttc ttcctccatc tttccttcta ctactagctt cttcaggagt tgaagctggt
+      301 gctggaacag gttgaacagt ttaccctccc cttgccggta acctggctca cgccggagca
+      361 tctgttgacc taactatttt ctccctacat cttgcaggtg tttcttcaat tcttggagca
+      421 attaatttta ttacaacaat tattaacatg aaacctgccg ctatctccca ataccaaact
+      481 cctctgttcg tatgagccgt cctaattaca gctgtccttc ttcttctgtc acttccagtt
+      541 cttgccgctg gcattacaat gcttctgaca gaccgaaacc tgaatacaac cttcttcgac
+      601 cctgcaggtg gaggag
+//
+
+LOCUS       HM389552                 652 bp    DNA     linear   VRT 01-NOV-2021
+DEFINITION  Katsuwonus pelamis voucher MFLIV2068 cytochrome oxidase subunit 1
+            (COI) gene, partial cds; mitochondrial.
+ACCESSION   HM389552
+VERSION     HM389552.1
+DBLINK      Project: 37833
+KEYWORDS    BARCODE.
+SOURCE      mitochondrion Katsuwonus pelamis (skipjack tuna)
+  ORGANISM  Katsuwonus pelamis
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Actinopterygii; Neopterygii; Teleostei; Neoteleostei;
+            Acanthomorphata; Pelagiaria; Scombriformes; Scombridae; Katsuwonus.
+REFERENCE   1  (bases 1 to 652)
+  CONSRTM   International Barcode of Life (iBOL)
+  TITLE     iBOL Data Release
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 652)
+  CONSRTM   International Barcode of Life (iBOL)
+  TITLE     Direct Submission
+  JOURNAL   Submitted (01-JUN-2010) Biodiversity Institute of Ontario,
+            University of Guelph, 50 Stone Rd West, Guelph, Ontario N1G2W1,
+            Canada
+COMMENT     ##International Barcode of Life (iBOL)Data-START##
+            Barcode Index Number :: BOLD:AAA5421
+            Order Assignment     :: Perciformes
+            iBOL Working Group   :: iBOL:WG1.1
+            iBOL Release Status  :: Phase 2
+            ##International Barcode of Life (iBOL)Data-END##
+FEATURES             Location/Qualifiers
+     source          1..652
+                     /organism="Katsuwonus pelamis"
+                     /organelle="mitochondrion"
+                     /mol_type="genomic DNA"
+                     /specimen_voucher="MFLIV2068"
+                     /db_xref="BOLD:MFLIV457-09.COI-5P"
+                     /db_xref="taxon:8226"
+                     /geo_loc_name="Mexico"
+                     /lat_lon="20.233 N 87.183 W"
+                     /collection_date="21-Mar-2006"
+                     /collected_by="Estrella Malca"
+                     /PCR_primers="fwd_seq:
+                     tgtaaaacgacggccagtcaaccaaccacaaagacattggcac, rev_seq:
+                     caggaaacagctatgacacttcagggtgaccgaagaatcagaa"
+                     /PCR_primers="fwd_seq:
+                     tgtaaaacgacggccagtcgactaatcataaagatatcggcac, rev_seq:
+                     caggaaacagctatgacacctcagggtgtccgaaraaycaraa"
+                     /PCR_primers="fwd_seq:
+                     tgtaaaacgacggccagttctcaaccaaccacaaagacattgg, rev_seq:
+                     caggaaacagctatgactagacttctgggtggccaaagaatca"
+                     /PCR_primers="fwd_seq:
+                     tgtaaaacgacggccagttctcaaccaaccacaargayatygg, rev_seq:
+                     caggaaacagctatgactagacttctgggtggccraaraayca"
+                     /PCR_primers="fwd_seq:
+                     tgtaaaacgacggccagtattcaaccaatcataaagatattgg, rev_seq:
+                     caggaaacagctatgactaaacttctggatgtccaaaaaatca"
+                     /PCR_primers="fwd_seq:
+                     tgtaaaacgacggccagttctcaaccaacca<i>aa<i>ga<i>at<i>gg,
+                     rev_seq:
+                     caggaaacagctatgactagacttctgggtg<i>cc<i>aa<i>aa<i>ca"
+     gene            <1..>652
+                     /gene="COI"
+     CDS             <1..>652
+                     /gene="COI"
+                     /codon_start=2
+                     /transl_table=2
+                     /product="cytochrome oxidase subunit 1"
+                     /protein_id="ADJ32887.1"
+                     /translation="LYLVFGAWAGMVGTALSLLIRAELSQPGALLGDDQIYNVIVTAH
+                     AFVMIFFMVMPIMIGGFGNWLIPLMIGAPDMAFPRMNNMSFWLLPPSFLLLLASSGVE
+                     AGAGTGWTVYPPLAGNLAHAGASVDLTIFSLHLAGVSSILGAINFITTIINMKPAAIS
+                     QYQTPLFVWAVLITAVLLLLSLPVLAAGITMLLTDRNLNTTFFDPAGGGDPILYQHL"
+ORIGIN      
+        1 cctttatcta gtattcggtg catgagctgg tatagttggc acggccttaa gcttgctcat
+       61 ccgagctgaa ctaagccaac caggtgccct tcttggggac gaccagatct acaatgtaat
+      121 cgttacggcc catgccttcg taatgatttt ctttatagta atgccaatta tgattggagg
+      181 gtttggaaac tgactcatcc ctctaatgat cggagctcca gacatggcat tccctcgaat
+      241 gaacaacatg agcttctgac ttcttcctcc atctttcctt ctactactag cttcttcagg
+      301 agttgaagct ggtgctggaa caggttgaac agtttaccct ccccttgccg gtaacctggc
+      361 tcacgccgga gcatctgttg acctaactat tttctcccta catcttgcag gtgtttcttc
+      421 aattcttgga gcaattaatt ttattacaac aattattaac atgaaacctg ccgctatctc
+      481 ccaataccaa actcctctgt tcgtatgagc cgtcctaatt acagctgtcc ttcttcttct
+      541 gtcacttcca gttcttgccg ctggcattac aatgcttctg acagaccgaa acctgaatac
+      601 aaccttcttc gaccctgcag gtggaggaga cccaattctt taccaacacc ta
+//
+

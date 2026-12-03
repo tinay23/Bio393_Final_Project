@@ -1,0 +1,465 @@
+LOCUS       EU752223                 652 bp    DNA     linear   VRT 26-JUL-2016
+DEFINITION  Thunnus alalunga voucher THUNALAL-A96-001 CERT cytochrome oxidase
+            subunit 1 (COI) gene, partial cds; mitochondrial.
+ACCESSION   EU752223
+VERSION     EU752223.1
+KEYWORDS    .
+SOURCE      mitochondrion Thunnus alalunga (albacore)
+  ORGANISM  Thunnus alalunga
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Actinopterygii; Neopterygii; Teleostei; Neoteleostei;
+            Acanthomorphata; Pelagiaria; Scombriformes; Scombridae; Thunnus.
+REFERENCE   1  (bases 1 to 652)
+  AUTHORS   Yancy,H.F., Zemlak,T.S., Mason,J.A., Fry,F.S., Randolph,S.C. and
+            Herbert,P.D.
+  TITLE     Potential Use of DNA Barcodes in Regulatory Science: Applications
+            of the Regulatory Fish Encyclopedia
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 652)
+  AUTHORS   Yancy,H.F., Zemlak,T.S., Mason,J.A., Fry,F.S., Randolph,S.C. and
+            Herbert,P.D.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (20-MAY-2008) Division of Animal Research, U.S. Food &
+            Drug Administration, 8401 Muirkirk Rd, Laurel, MD 20708, USA
+FEATURES             Location/Qualifiers
+     source          1..652
+                     /organism="Thunnus alalunga"
+                     /organelle="mitochondrion"
+                     /mol_type="genomic DNA"
+                     /specimen_voucher="THUNALAL-A96-001 CERT"
+                     /db_xref="BOLD:RFE404-05"
+                     /db_xref="taxon:8235"
+                     /PCR_primers="fwd_seq: ttctccaccaaccacaargayatygg,
+                     rev_seq: cacctcagggtgtccgaaraaycaraa"
+     gene            <1..>652
+                     /gene="COI"
+     CDS             <1..>652
+                     /gene="COI"
+                     /codon_start=2
+                     /transl_table=2
+                     /product="cytochrome oxidase subunit 1"
+                     /protein_id="ACD78099.1"
+                     /translation="LYLVFGAWAGMVGTALSLLIRAELSQPGALLGDDQIYNVIVTTH
+                     AFVMIFFMVMPIMIGGFGNWLIPLMIGAPDMAFPRMNNMSFWLLPPSFLLLLASSGVE
+                     AGAGTGWTVYPPLAGNLAHAGASVDLTIFSLHLAGVSSILGAINFITTIINMKPAAIS
+                     QYQTPLFVWAVLITAVLLLLSLPVLAAGITMLLTDRNLNTTFFDPAGGGDPILYQHL"
+ORIGIN      
+        1 cctctatcta gtattcggtg catgagctgg aatagttggc acggccttaa gcttgctcat
+       61 ccgagctgaa ctaagccaac caggtgccct tcttggggac gaccagatct acaatgtaat
+      121 cgttacgacc catgccttcg taatgatttt ctttatagta ataccaatta tgattggagg
+      181 atttggaaac tgacttattc ctctaatgat cggagccccc gacatggcat tcccacgaat
+      241 gaacaacatg agcttctgac tccttcctcc ctctttcctt ctgctcctag cttcttcagg
+      301 agttgaggct ggggccggaa ccggttgaac agtctaccct ccccttgccg gcaacctagc
+      361 ccacgcaggg gcatcagttg acctaactat tttctcactt cacttagcag gggtttcctc
+      421 aattcttggg gcaattaact tcatcacaac aattatcaat atgaaacctg cagctatctc
+      481 tcaatatcaa acaccactgt ttgtatgagc tgtactaatt acagctgttc ttcttctact
+      541 ttcccttcca gtccttgccg ctggtattac aatgctcctt acagaccgaa acctaaatac
+      601 aaccttcttc gaccctgcag gagggggaga cccaatcctt taccagcatc ta
+//
+
+LOCUS       EU752222                 652 bp    DNA     linear   VRT 26-JUL-2016
+DEFINITION  Thunnus alalunga voucher THUNALAL-A96-003 CERT cytochrome oxidase
+            subunit 1 (COI) gene, partial cds; mitochondrial.
+ACCESSION   EU752222
+VERSION     EU752222.1
+KEYWORDS    .
+SOURCE      mitochondrion Thunnus alalunga (albacore)
+  ORGANISM  Thunnus alalunga
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Actinopterygii; Neopterygii; Teleostei; Neoteleostei;
+            Acanthomorphata; Pelagiaria; Scombriformes; Scombridae; Thunnus.
+REFERENCE   1  (bases 1 to 652)
+  AUTHORS   Yancy,H.F., Zemlak,T.S., Mason,J.A., Fry,F.S., Randolph,S.C. and
+            Herbert,P.D.
+  TITLE     Potential Use of DNA Barcodes in Regulatory Science: Applications
+            of the Regulatory Fish Encyclopedia
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 652)
+  AUTHORS   Yancy,H.F., Zemlak,T.S., Mason,J.A., Fry,F.S., Randolph,S.C. and
+            Herbert,P.D.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (20-MAY-2008) Division of Animal Research, U.S. Food &
+            Drug Administration, 8401 Muirkirk Rd, Laurel, MD 20708, USA
+FEATURES             Location/Qualifiers
+     source          1..652
+                     /organism="Thunnus alalunga"
+                     /organelle="mitochondrion"
+                     /mol_type="genomic DNA"
+                     /specimen_voucher="THUNALAL-A96-003 CERT"
+                     /db_xref="BOLD:RFE231-05"
+                     /db_xref="taxon:8235"
+                     /PCR_primers="fwd_seq: ttctccaccaaccacaargayatygg,
+                     rev_seq: cacctcagggtgtccgaaraaycaraa"
+     gene            <1..>652
+                     /gene="COI"
+     CDS             <1..>652
+                     /gene="COI"
+                     /codon_start=2
+                     /transl_table=2
+                     /product="cytochrome oxidase subunit 1"
+                     /protein_id="ACD78098.1"
+                     /translation="LYLVFGAWAGMVGTALSLLIRAELSQPGALLGDDQIYNVIVTAH
+                     AFVMIFFMVMPIMIGGFGNWLIPLMIGAPDMAFPRMNNMSFWLLPPSFLLLLASSGVE
+                     AGAGTGWTVYPPLAGNLAHAGASVDLTIFSLHLAGVSSILGAINFITTIINMKPAAIS
+                     QYQTPLFVWAVLITAVLLLLSLPVLAAGITMLLTDRNLNTTFFDPAGGGDPILYQHL"
+ORIGIN      
+        1 cctctatcta gtattcggtg catgagctgg aatagttggc acggccttaa gcttgctcat
+       61 ccgagctgaa ctaagccaac caggtgccct tcttggggac gaccagatct acaatgtaat
+      121 cgttacggcc catgccttcg taatgatttt ctttatagta ataccaatta tgattggagg
+      181 atttggaaac tgacttattc ctctaatgat cggagccccc gacatggcat tcccacgaat
+      241 gaacaacatg agcttctgac tccttcctcc ctctttcctt ctgctcctag cttcttcagg
+      301 agttgaggct ggggccggaa ccggttgaac agtctaccct ccccttgccg gcaacctagc
+      361 ccacgcaggg gcatcagttg acctaactat tttctcactt cacttagcag gggtttcctc
+      421 aattcttggg gcaattaatt tcattacaac aattatcaat atgaaacctg cagctatctc
+      481 tcaatatcaa acaccactgt ttgtatgagc tgtactaatt acagctgttc ttcttctact
+      541 ttcccttcca gtccttgccg ctggtattac aatgctcctt acagaccgaa acctaaatac
+      601 aaccttcttc gaccctgcag gagggggaga cccaatcctt taccagcatc ta
+//
+
+LOCUS       EU752221                 652 bp    DNA     linear   VRT 26-JUL-2016
+DEFINITION  Thunnus alalunga voucher THUNALAL-A96-002 CERT cytochrome oxidase
+            subunit 1 (COI) gene, partial cds; mitochondrial.
+ACCESSION   EU752221
+VERSION     EU752221.1
+KEYWORDS    .
+SOURCE      mitochondrion Thunnus alalunga (albacore)
+  ORGANISM  Thunnus alalunga
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Actinopterygii; Neopterygii; Teleostei; Neoteleostei;
+            Acanthomorphata; Pelagiaria; Scombriformes; Scombridae; Thunnus.
+REFERENCE   1  (bases 1 to 652)
+  AUTHORS   Yancy,H.F., Zemlak,T.S., Mason,J.A., Fry,F.S., Randolph,S.C. and
+            Herbert,P.D.
+  TITLE     Potential Use of DNA Barcodes in Regulatory Science: Applications
+            of the Regulatory Fish Encyclopedia
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 652)
+  AUTHORS   Yancy,H.F., Zemlak,T.S., Mason,J.A., Fry,F.S., Randolph,S.C. and
+            Herbert,P.D.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (20-MAY-2008) Division of Animal Research, U.S. Food &
+            Drug Administration, 8401 Muirkirk Rd, Laurel, MD 20708, USA
+FEATURES             Location/Qualifiers
+     source          1..652
+                     /organism="Thunnus alalunga"
+                     /organelle="mitochondrion"
+                     /mol_type="genomic DNA"
+                     /specimen_voucher="THUNALAL-A96-002 CERT"
+                     /db_xref="BOLD:RFE233-05"
+                     /db_xref="taxon:8235"
+                     /PCR_primers="fwd_seq: ttctccaccaaccacaargayatygg,
+                     rev_seq: cacctcagggtgtccgaaraaycaraa"
+     gene            <1..>652
+                     /gene="COI"
+     CDS             <1..>652
+                     /gene="COI"
+                     /codon_start=2
+                     /transl_table=2
+                     /product="cytochrome oxidase subunit 1"
+                     /protein_id="ACD78097.1"
+                     /translation="LYLVFGAWAGMVGTALSLLIRAELSQPGALLGDDQIYNVIVTAH
+                     AFVMIFFMVMPIMIGGFGNWLIPLMIGAPDMAFPRMNNMSFWLLPPSFLLLLASSGVE
+                     AGAGTGWTVYPPLAGNLAHAGASVDLTIFSLHLAGVSSILGAINFITTIINMKPAAIS
+                     QYQTPLFVWAVLITAVLLLLSLPVLAAGITMLLTDRNLNTTFFDPAGGGDPILYQHL"
+ORIGIN      
+        1 cctctatcta gtattcggtg catgagctgg aatagttggc acggccttaa gcttgctcat
+       61 ccgagctgaa ctaagccaac caggtgccct tcttggggac gaccagatct acaatgtaat
+      121 cgttacggcc catgccttcg taatgatttt ctttatagta ataccaatta tgattggagg
+      181 atttggaaac tgacttattc ctctaatgat cggagccccc gacatggcat tcccacgaat
+      241 gaacaacatg agcttctgac tccttcctcc ctctttcctt ctgctcctag cttcttcagg
+      301 agttgaggct ggggccggaa ctggttgaac agtctaccct ccccttgccg gcaacctagc
+      361 ccacgcaggg gcatcagttg acctaactat tttctcactt cacttagcag gggtttcctc
+      421 aattcttggg gcaattaact tcatcacaac aattatcaat atgaaacctg cagctatctc
+      481 tcaatatcaa acaccactgt ttgtatgagc tgtactaatt acagctgttc ttcttctact
+      541 ttcccttcca gtccttgccg ctggtattac aatgctcctt acagaccgaa acctaaatac
+      601 aaccttcttc gaccctgcag gagggggaga cccaatcctt taccagcatc ta
+//
+
+LOCUS       GQ414571                 618 bp    DNA     linear   VRT 11-FEB-2016
+DEFINITION  Thunnus alalunga isolate TA4 cytochrome oxidase subunit 1 (COI)
+            gene, partial cds; mitochondrial.
+ACCESSION   GQ414571
+VERSION     GQ414571.1
+KEYWORDS    .
+SOURCE      mitochondrion Thunnus alalunga (albacore)
+  ORGANISM  Thunnus alalunga
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Actinopterygii; Neopterygii; Teleostei; Neoteleostei;
+            Acanthomorphata; Pelagiaria; Scombriformes; Scombridae; Thunnus.
+REFERENCE   1  (bases 1 to 618)
+  AUTHORS   Vinas,J. and Tudela,S.
+  TITLE     A validated methodology for genetic identification of tuna species
+            (genus Thunnus)
+  JOURNAL   PLoS ONE 4 (10), E7606 (2009)
+   PUBMED   19898615
+REFERENCE   2  (bases 1 to 618)
+  AUTHORS   Vinas,J.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (26-JUL-2009) Biology, Universitat de Girona, Facultat de
+            Ciencies, Campus Montilivi S/N, Girona, Girona 17071, Spain
+FEATURES             Location/Qualifiers
+     source          1..618
+                     /organism="Thunnus alalunga"
+                     /organelle="mitochondrion"
+                     /mol_type="genomic DNA"
+                     /isolate="TA4"
+                     /db_xref="taxon:8235"
+     gene            <1..>618
+                     /gene="COI"
+     CDS             <1..>618
+                     /gene="COI"
+                     /codon_start=1
+                     /transl_table=2
+                     /product="cytochrome oxidase subunit 1"
+                     /protein_id="ACZ48710.1"
+                     /translation="GTALSLLIRAELSQPGALLGDDQIYNVIVTAHAFVMIFFMVMPI
+                     MIGGFGNWLIPLMIGAPDMAFPRMNNMSFWLLPPSFLLLLASSGVEAGAGTGWTVYPP
+                     LAGNLAHAGASVDLTIFSLHLAGVSSILGAINFITTIINMKPAAISQYQTPLFVWAVL
+                     ITAVLLLLSLPVLAAGITMLLTDRNLNTTFFDPAGGGDPILYQHLF"
+ORIGIN      
+        1 ggcacggcct taagcttgct catccgagct gaactaagcc aaccaggtgc ccttcttggg
+       61 gacgaccaga tctacaatgt aatcgttacg gcccatgcct tcgtaatgat tttctttata
+      121 gtaataccaa ttatgattgg aggatttgga aactgactta ttcctctaat gatcggagcc
+      181 cccgacatgg cattcccacg aataaacaac atgagcttct gactccttcc tccctctttc
+      241 cttctgctcc tagcttcttc aggagttgag gctggggccg gaaccggttg aacagtctac
+      301 cctccccttg ccggcaacct agcccacgca ggggcatcag ttgacctaac tattttctca
+      361 cttcacttag caggggtttc ctcaattctt ggggcaatta acttcatcac aacaattatc
+      421 aatatgaaac ctgcagctat ctctcaatat caaacaccac tgtttgtatg agctgtacta
+      481 attacagctg ttcttcttct actttccctt ccagtccttg ccgctggtat tacaatgctc
+      541 cttacagacc gaaacctaaa tacaaccttc ttcgaccctg caggaggggg agacccaatc
+      601 ctttaccagc atctattc
+//
+
+LOCUS       FJ605808                 655 bp    DNA     linear   VRT 11-FEB-2016
+DEFINITION  Thunnus alalunga voucher JHL569 cytochrome oxidase subunit I (COI)
+            gene, partial cds; mitochondrial.
+ACCESSION   FJ605808
+VERSION     FJ605808.1
+KEYWORDS    .
+SOURCE      mitochondrion Thunnus alalunga (albacore)
+  ORGANISM  Thunnus alalunga
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Actinopterygii; Neopterygii; Teleostei; Neoteleostei;
+            Acanthomorphata; Pelagiaria; Scombriformes; Scombridae; Thunnus.
+REFERENCE   1  (bases 1 to 655)
+  AUTHORS   Lowenstein,J.H., Amato,G. and Kolokotronis,S.O.
+  TITLE     The real maccoyii: identifying tuna sushi with DNA
+            barcodes--contrasting characteristic attributes and genetic
+            distances
+  JOURNAL   PLoS ONE 4 (11), E7866 (2009)
+   PUBMED   19924239
+REFERENCE   2  (bases 1 to 655)
+  AUTHORS   Lowenstein,J.H.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (04-JAN-2009) Deptartment of Ichthyology, American Museum
+            of Natural History, Central Park West at 79th St., New York, NY
+            10024-5192, USA
+FEATURES             Location/Qualifiers
+     source          1..655
+                     /organism="Thunnus alalunga"
+                     /organelle="mitochondrion"
+                     /mol_type="genomic DNA"
+                     /specimen_voucher="JHL569"
+                     /db_xref="taxon:8235"
+     gene            <1..>655
+                     /gene="COI"
+     CDS             <1..>655
+                     /gene="COI"
+                     /codon_start=2
+                     /transl_table=2
+                     /product="cytochrome oxidase subunit I"
+                     /protein_id="ACU31453.1"
+                     /translation="LYLVFGAWAGMVGTALSLLIRAELSQPGALLGDDQIYNVIVTAH
+                     AFVMIFFMVMPIMIGGFGNWLIPLMIGAPDMAFPRMNNMSFWLLPPSFLLLLASSGVE
+                     AGAGTGWTVYPPLAGNLAHAGASVDLTIFSLHLAGVSSILGAINFITTIINMKPAAIS
+                     QYQTPLFVWAVLITAVLLLLSLPVLAAGITMLLTDRNLNTTFFDPAGGGDPILYQHLF
+                     "
+ORIGIN      
+        1 cctctatcta gtattcggtg catgagctgg aatagttggc acggccttaa gcttgctcat
+       61 ccgagctgaa ctaagccaac caggtgccct tcttggggac gaccagatct acaatgtaat
+      121 cgttacggcc catgccttcg taatgatttt ctttatagta ataccaatta tgattggagg
+      181 atttggaaac tgacttattc ctctaatgat cggagccccc gacatggcat tcccacgaat
+      241 gaacaacatg agcttctgac tccttcctcc ctctttcctt ctgctcctag cttcttcagg
+      301 agttgaggct ggggccggaa ccggttgaac agtctaccct ccccttgccg gcaacctagc
+      361 ccacgcaggg gcatcagttg acctaactat tttctcactt cacttagcag gggtttcctc
+      421 aattcttggg gcaattaact tcattacaac aattatcaat atgaaacctg cagctatctc
+      481 tcaatatcaa acaccactgt ttgtatgagc tgtactaatt acagctgttc tccttctact
+      541 ttcccttcca gtccttgccg ctggtattac aatgctcctt acagaccgaa acctaaatac
+      601 aaccttcttc gaccctgcag gagggggaga cccaatcctt taccagcatc tattc
+//
+
+LOCUS       FJ605798                 655 bp    DNA     linear   VRT 11-FEB-2016
+DEFINITION  Thunnus alalunga voucher JHL559 cytochrome oxidase subunit I (COI)
+            gene, partial cds; mitochondrial.
+ACCESSION   FJ605798
+VERSION     FJ605798.1
+KEYWORDS    .
+SOURCE      mitochondrion Thunnus alalunga (albacore)
+  ORGANISM  Thunnus alalunga
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Actinopterygii; Neopterygii; Teleostei; Neoteleostei;
+            Acanthomorphata; Pelagiaria; Scombriformes; Scombridae; Thunnus.
+REFERENCE   1  (bases 1 to 655)
+  AUTHORS   Lowenstein,J.H., Amato,G. and Kolokotronis,S.O.
+  TITLE     The real maccoyii: identifying tuna sushi with DNA
+            barcodes--contrasting characteristic attributes and genetic
+            distances
+  JOURNAL   PLoS ONE 4 (11), E7866 (2009)
+   PUBMED   19924239
+REFERENCE   2  (bases 1 to 655)
+  AUTHORS   Lowenstein,J.H.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (04-JAN-2009) Deptartment of Ichthyology, American Museum
+            of Natural History, Central Park West at 79th St., New York, NY
+            10024-5192, USA
+FEATURES             Location/Qualifiers
+     source          1..655
+                     /organism="Thunnus alalunga"
+                     /organelle="mitochondrion"
+                     /mol_type="genomic DNA"
+                     /specimen_voucher="JHL559"
+                     /db_xref="taxon:8235"
+     gene            <1..>655
+                     /gene="COI"
+     CDS             <1..>655
+                     /gene="COI"
+                     /codon_start=2
+                     /transl_table=2
+                     /product="cytochrome oxidase subunit I"
+                     /protein_id="ACU31443.1"
+                     /translation="LYLVFGAWAGMVGTALSLLIRAELSQPGALLGDDQIYNVIVTAH
+                     AFVMIFFMVMPIMIGGFGNWLIPLMIGAPDMAFPRMNNMSFWLLPPSFLLLLASSGVE
+                     AGAGTGWTVYPPLAGNLAHAGASVDLTIFSLHLAGVSSILGAINFITTIINMKPAAIS
+                     QYQTPLFVWAVLITAVLLLLSLPVLAAGITMLLTDRNLNTTFFDPAGGGDPILYQHLF
+                     "
+ORIGIN      
+        1 cctctatcta gtattcggtg catgagctgg aatagttggc acggccttaa gcttgctcat
+       61 ccgagctgaa ctaagccaac caggtgccct tcttggggac gaccagatct acaatgtaat
+      121 cgttacggcc catgccttcg taatgatttt ctttatagta ataccaatta tgattggagg
+      181 atttggaaac tgacttattc ctctaatgat cggagccccc gacatggcat tcccacgaat
+      241 gaacaacatg agcttctgac tccttcctcc ctctttcctt ctgctcctag cttcttcagg
+      301 agttgaggct ggggccggga ccggttgaac agtctaccct ccccttgccg gcaacctagc
+      361 ccacgcaggg gcatcagttg acctaactat tttctcactt cacttagcag gggtttcctc
+      421 aattcttggg gcaattaact tcattacaac aattatcaat atgaaacctg cagctatctc
+      481 tcaatatcaa acaccactgt ttgtatgagc tgtactaatt acagctgttc ttcttctact
+      541 ttctcttcca gtccttgccg ctggtattac aatgctcctt acagaccgaa acctaaatac
+      601 aaccttcttc gaccctgcag gagggggaga cccaatcctt taccagcatc tattc
+//
+
+LOCUS       FJ605767                 655 bp    DNA     linear   VRT 11-FEB-2016
+DEFINITION  Thunnus alalunga voucher JHL528 cytochrome oxidase subunit I (COI)
+            gene, partial cds; mitochondrial.
+ACCESSION   FJ605767
+VERSION     FJ605767.1
+KEYWORDS    .
+SOURCE      mitochondrion Thunnus alalunga (albacore)
+  ORGANISM  Thunnus alalunga
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Actinopterygii; Neopterygii; Teleostei; Neoteleostei;
+            Acanthomorphata; Pelagiaria; Scombriformes; Scombridae; Thunnus.
+REFERENCE   1  (bases 1 to 655)
+  AUTHORS   Lowenstein,J.H., Amato,G. and Kolokotronis,S.O.
+  TITLE     The real maccoyii: identifying tuna sushi with DNA
+            barcodes--contrasting characteristic attributes and genetic
+            distances
+  JOURNAL   PLoS ONE 4 (11), E7866 (2009)
+   PUBMED   19924239
+REFERENCE   2  (bases 1 to 655)
+  AUTHORS   Lowenstein,J.H.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (04-JAN-2009) Deptartment of Ichthyology, American Museum
+            of Natural History, Central Park West at 79th St., New York, NY
+            10024-5192, USA
+FEATURES             Location/Qualifiers
+     source          1..655
+                     /organism="Thunnus alalunga"
+                     /organelle="mitochondrion"
+                     /mol_type="genomic DNA"
+                     /specimen_voucher="JHL528"
+                     /db_xref="taxon:8235"
+     gene            <1..>655
+                     /gene="COI"
+     CDS             <1..>655
+                     /gene="COI"
+                     /codon_start=2
+                     /transl_table=2
+                     /product="cytochrome oxidase subunit I"
+                     /protein_id="ACU31412.1"
+                     /translation="LYLVFGAWAGMVGTALSLLIRAELSQPGALLGDDQIYNVIVTAH
+                     AFVMIFFMVMPIMIGGFGNWLIPLMIGAPDMAFPRMNNMSFWLLPPSFLLLLASSGVE
+                     AGAGTGWTVYPPLAGNLAHAGASVDLTIFSLHLAGVSSILGAINFITTIINMKPAAIS
+                     QYQTPLFVWAVLITAVLLLLSLPVLAAGITMLLTDRNLNTTFFDPAGGGDPILYQHLF
+                     "
+ORIGIN      
+        1 cctctatcta gtattcggtg catgagctgg aatagttggc acggccttaa gcttgctcat
+       61 ccgagctgaa ctaagccaac caggtgccct tcttggggac gaccagatct acaatgtaat
+      121 cgttacggcc catgccttcg taatgatttt ctttatagta ataccaatta tgattggagg
+      181 atttggaaac tgacttattc ctctaatgat cggagccccc gacatggcat tcccacgaat
+      241 gaacaacatg agcttctgac tccttcctcc ctctttcctt ctgctcctag cttcttcagg
+      301 agttgaggct ggggccggaa ccggttgaac agtctaccct ccccttgccg gcaacctagc
+      361 ccacgcaggg gcatcagttg acctaactat tttctcactt cacttagcag gggtttcctc
+      421 aattcttggg gcaattaact tcatcacaac aattatcaat atgaaacctg cagctatctc
+      481 tcaatatcaa acaccactgt ttgtatgagc tgtactaatt acagctgttc ttcttctact
+      541 ttcccttcca gtccttgccg ctggtattac aatgctcctt acagaccgaa acctaaatac
+      601 aaccttcttc gaccctgcag gagggggaga cccaatcctt taccagcatc tattc
+//
+
+LOCUS       JN007753                 605 bp    DNA     linear   VRT 07-MAR-2014
+DEFINITION  Thunnus alalunga isolate Tuna2 cytochrome oxidase subunit I (COI)
+            gene, partial cds; mitochondrial.
+ACCESSION   JN007753
+VERSION     JN007753.1
+KEYWORDS    .
+SOURCE      mitochondrion Thunnus alalunga (albacore)
+  ORGANISM  Thunnus alalunga
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Actinopterygii; Neopterygii; Teleostei; Neoteleostei;
+            Acanthomorphata; Pelagiaria; Scombriformes; Scombridae; Thunnus.
+REFERENCE   1  (bases 1 to 605)
+  AUTHORS   Ardura,A., Planes,S. and Garcia-Vazquez,E.
+  TITLE     Applications of DNA barcoding to fish landings: authentication and
+            diversity assessment
+  JOURNAL   Zookeys 365, 49-65 (2013)
+   PUBMED   24453550
+REFERENCE   2  (bases 1 to 605)
+  AUTHORS   Ardura,A., Planes,S. and Garcia-Vazquez,E.
+  TITLE     Metagenome and aquatic biodiversity
+  JOURNAL   Unpublished
+REFERENCE   3  (bases 1 to 605)
+  AUTHORS   Ardura,A., Planes,S. and Garcia-Vazquez,E.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (29-APR-2011) Biologia Funcional, Universidad de Oviedo,
+            C/ Julian Claveria, s/n, Oviedo, Asturias 33006, Spain
+FEATURES             Location/Qualifiers
+     source          1..605
+                     /organism="Thunnus alalunga"
+                     /organelle="mitochondrion"
+                     /mol_type="genomic DNA"
+                     /isolate="Tuna2"
+                     /db_xref="taxon:8235"
+     gene            <1..>605
+                     /gene="COI"
+     CDS             <1..>605
+                     /gene="COI"
+                     /codon_start=3
+                     /transl_table=2
+                     /product="cytochrome oxidase subunit I"
+                     /protein_id="AEI83732.1"
+                     /translation="ALSLLIRAELSQPGALLGDDQIYNVIVTAHAFVMIFFMVMPIMI
+                     GGFGNWLIPLMIGAPDMAFPRMNNMSFWLLPPSFLLLLASSGVEAGAGTGWTVYPPLA
+                     GNLAHAGASVDLTIFSLHLAGVSSILGAINFITTIINMKPAAISQYQTPLFVWAVLIT
+                     AVLLLLSLPVLAAGITMLLTDRNLNTTFFDPAGGGDPILYQ"
+ORIGIN      
+        1 cggccttaag cttgctcatc cgagctgaac taagccaacc aggtgccctt cttggggacg
+       61 accagatcta caatgtaatc gttacggccc atgccttcgt aatgattttc tttatagtaa
+      121 taccaattat gattggagga tttggaaact gacttattcc tctaatgatc ggagcccccg
+      181 acatggcatt cccacgaatg aacaacatga gcttctgact ccttcctccc tctttccttc
+      241 tgctcctagc ttcttcagga gttgaggctg gggccggaac cggttgaaca gtctaccctc
+      301 cccttgccgg caacctagcc cacgcagggg catcagttga cctaactatt ttctcacttc
+      361 acttagcagg ggtttcctca attcttgggg caattaactt cattacaaca attatcaata
+      421 tgaaacctgc agctatctct caatatcaaa caccactgtt tgtatgagct gtactaatta
+      481 cagctgttct tcttctactt tcccttccag tccttgccgc tggtattaca atgctcctta
+      541 cagaccgaaa cctaaataca accttcttcg accctgcagg agggggagac ccaatccttt
+      601 accag
+//
+

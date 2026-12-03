@@ -1,0 +1,121 @@
+test_accession,true_species,length,condition,predicted_species,nearest_species,reference_accession,identity,coverage,margin,status,reason,outcome
+PX362961.1,Thunnus albacares,100,present,uncertain,Thunnus albacares,PX362995.1,100.0,100.0,0.0,uncertain,similar_species_scores,uncertain
+PX362961.1,Thunnus albacares,100,missing,Thunnus obesus,Thunnus obesus,HQ611138.1,100.0,100.0,1.5,accepted,passes_rule,incorrect
+PX362961.1,Thunnus albacares,200,present,uncertain,Thunnus albacares,PX362995.1,100.0,100.0,0.75,uncertain,similar_species_scores,uncertain
+PX362961.1,Thunnus albacares,200,missing,Thunnus obesus,Thunnus obesus,HQ611138.1,99.5,100.0,1.5,accepted,passes_rule,incorrect
+PX362961.1,Thunnus albacares,300,present,uncertain,Thunnus albacares,PX362995.1,100.0,100.0,0.5,uncertain,similar_species_scores,uncertain
+PX362961.1,Thunnus albacares,300,missing,Thunnus obesus,Thunnus obesus,HQ611138.1,99.666667,100.0,1.0,accepted,passes_rule,incorrect
+PX362961.1,Thunnus albacares,500,present,uncertain,Thunnus albacares,PX362988.1,99.8,100.0,0.0,uncertain,similar_species_scores,uncertain
+PX362961.1,Thunnus albacares,500,missing,uncertain,Thunnus obesus,HQ611138.1,99.8,100.0,0.6,uncertain,similar_species_scores,uncertain
+PX362998.1,Thunnus albacares,100,present,uncertain,Thunnus albacares,PX362995.1,100.0,100.0,0.0,uncertain,similar_species_scores,uncertain
+PX362998.1,Thunnus albacares,100,missing,Thunnus obesus,Thunnus obesus,HQ611138.1,100.0,100.0,1.5,accepted,passes_rule,incorrect
+PX362998.1,Thunnus albacares,200,present,uncertain,Thunnus albacares,PX362995.1,100.0,100.0,0.75,uncertain,similar_species_scores,uncertain
+PX362998.1,Thunnus albacares,200,missing,Thunnus obesus,Thunnus obesus,HQ611138.1,99.5,100.0,1.5,accepted,passes_rule,incorrect
+PX362998.1,Thunnus albacares,300,present,uncertain,Thunnus albacares,PX362995.1,99.333333,100.0,0.5,uncertain,similar_species_scores,uncertain
+PX362998.1,Thunnus albacares,300,missing,Thunnus obesus,Thunnus obesus,HQ611138.1,99.0,100.0,1.0,accepted,passes_rule,incorrect
+PX362998.1,Thunnus albacares,500,present,uncertain,Thunnus albacares,PX362988.1,99.4,100.0,0.0,uncertain,similar_species_scores,uncertain
+PX362998.1,Thunnus albacares,500,missing,uncertain,Thunnus obesus,HQ611138.1,99.4,100.0,0.6,uncertain,similar_species_scores,uncertain
+PX363002.1,Thunnus albacares,100,present,uncertain,Thunnus albacares,PX362995.1,99.0,100.0,0.0,uncertain,similar_species_scores,uncertain
+PX363002.1,Thunnus albacares,100,missing,Thunnus obesus,Thunnus obesus,HQ611138.1,99.0,100.0,1.5,accepted,passes_rule,incorrect
+PX363002.1,Thunnus albacares,200,present,uncertain,Thunnus albacares,PX362995.1,99.5,100.0,0.75,uncertain,similar_species_scores,uncertain
+PX363002.1,Thunnus albacares,200,missing,Thunnus obesus,Thunnus obesus,HQ611138.1,99.0,100.0,1.5,accepted,passes_rule,incorrect
+PX363002.1,Thunnus albacares,300,present,uncertain,Thunnus albacares,PX362995.1,99.666667,100.0,0.5,uncertain,similar_species_scores,uncertain
+PX363002.1,Thunnus albacares,300,missing,Thunnus obesus,Thunnus obesus,HQ611138.1,99.333333,100.0,1.0,accepted,passes_rule,incorrect
+PX363002.1,Thunnus albacares,500,present,uncertain,Thunnus albacares,PX362988.1,99.6,100.0,0.0,uncertain,similar_species_scores,uncertain
+PX363002.1,Thunnus albacares,500,missing,uncertain,Thunnus obesus,HQ611138.1,99.6,100.0,0.6,uncertain,similar_species_scores,uncertain
+KY372226.1,Thunnus obesus,100,present,Thunnus obesus,Thunnus obesus,GU451787.1,100.0,100.0,1.5,accepted,passes_rule,correct
+KY372226.1,Thunnus obesus,100,missing,Thunnus albacares,Thunnus albacares,PX362995.1,99.0,100.0,1.5,accepted,passes_rule,incorrect
+KY372226.1,Thunnus obesus,200,present,Thunnus obesus,Thunnus obesus,GU451787.1,100.0,100.0,1.5,accepted,passes_rule,correct
+KY372226.1,Thunnus obesus,200,missing,Thunnus albacares,Thunnus albacares,PX362995.1,99.0,100.0,2.25,accepted,passes_rule,incorrect
+KY372226.1,Thunnus obesus,300,present,Thunnus obesus,Thunnus obesus,GU451787.1,100.0,100.0,1.0,accepted,passes_rule,correct
+KY372226.1,Thunnus obesus,300,missing,Thunnus albacares,Thunnus albacares,PX362995.1,99.333333,100.0,1.5,accepted,passes_rule,incorrect
+KY372226.1,Thunnus obesus,500,present,uncertain,Thunnus obesus,GU451787.1,99.8,100.0,0.9,uncertain,similar_species_scores,uncertain
+KY372226.1,Thunnus obesus,500,missing,uncertain,Thunnus albacares,PX362988.1,99.2,100.0,0.6,uncertain,similar_species_scores,uncertain
+LN908916.1,Thunnus obesus,100,present,uncertain,Thunnus albacares,PX362995.1,100.0,100.0,0.0,uncertain,similar_species_scores,uncertain
+LN908916.1,Thunnus obesus,100,missing,Thunnus albacares,Thunnus albacares,PX362995.1,100.0,100.0,1.5,accepted,passes_rule,incorrect
+LN908916.1,Thunnus obesus,200,present,uncertain,Thunnus albacares,PX362995.1,99.5,100.0,0.75,uncertain,similar_species_scores,uncertain
+LN908916.1,Thunnus obesus,200,missing,uncertain,Thunnus albacares,PX362995.1,99.5,100.0,0.75,uncertain,similar_species_scores,uncertain
+LN908916.1,Thunnus obesus,300,present,uncertain,Thunnus albacares,PX362995.1,99.666667,100.0,0.5,uncertain,similar_species_scores,uncertain
+LN908916.1,Thunnus obesus,300,missing,uncertain,Thunnus albacares,PX362995.1,99.666667,100.0,0.5,uncertain,similar_species_scores,uncertain
+LN908916.1,Thunnus obesus,500,present,uncertain,Thunnus albacares,PX362988.1,99.6,100.0,0.0,uncertain,similar_species_scores,uncertain
+LN908916.1,Thunnus obesus,500,missing,uncertain,Thunnus albacares,PX362988.1,99.6,100.0,0.6,uncertain,similar_species_scores,uncertain
+MN893173.1,Thunnus obesus,100,present,Thunnus obesus,Thunnus obesus,GU451787.1,100.0,100.0,1.5,accepted,passes_rule,correct
+MN893173.1,Thunnus obesus,100,missing,Thunnus albacares,Thunnus albacares,PX362995.1,99.0,100.0,1.5,accepted,passes_rule,incorrect
+MN893173.1,Thunnus obesus,200,present,Thunnus obesus,Thunnus obesus,GU451787.1,99.5,100.0,1.5,accepted,passes_rule,correct
+MN893173.1,Thunnus obesus,200,missing,Thunnus albacares,Thunnus albacares,PX362995.1,98.5,100.0,2.25,accepted,passes_rule,incorrect
+MN893173.1,Thunnus obesus,300,present,Thunnus obesus,Thunnus obesus,GU451787.1,99.666667,100.0,1.0,accepted,passes_rule,correct
+MN893173.1,Thunnus obesus,300,missing,Thunnus albacares,Thunnus albacares,PX362995.1,99.0,100.0,1.5,accepted,passes_rule,incorrect
+MN893173.1,Thunnus obesus,500,present,uncertain,Thunnus obesus,GU451787.1,99.6,100.0,0.9,uncertain,similar_species_scores,uncertain
+MN893173.1,Thunnus obesus,500,missing,uncertain,Thunnus albacares,PX362988.1,99.0,100.0,0.6,uncertain,similar_species_scores,uncertain
+FJ605808.1,Thunnus alalunga,100,present,uncertain,Thunnus alalunga,EU752222.1,100.0,100.0,0.0,uncertain,similar_species_scores,uncertain
+FJ605808.1,Thunnus alalunga,100,missing,Thunnus thynnus,Thunnus thynnus,KT003909.1,100.0,100.0,3.0,accepted,passes_rule,incorrect
+FJ605808.1,Thunnus alalunga,200,present,Thunnus alalunga,Thunnus alalunga,EU752222.1,100.0,100.0,2.25,accepted,passes_rule,correct
+FJ605808.1,Thunnus alalunga,200,missing,uncertain,Thunnus albacares,PX362995.1,98.5,100.0,0.0,uncertain,similar_species_scores,uncertain
+FJ605808.1,Thunnus alalunga,300,present,Thunnus alalunga,Thunnus alalunga,EU752222.1,99.666667,100.0,1.5,accepted,passes_rule,correct
+FJ605808.1,Thunnus alalunga,300,missing,uncertain,Thunnus albacares,PX362995.1,98.666667,100.0,0.0,uncertain,similar_species_scores,uncertain
+FJ605808.1,Thunnus alalunga,500,present,Thunnus alalunga,Thunnus alalunga,EU752222.1,99.6,100.0,1.8,accepted,passes_rule,correct
+FJ605808.1,Thunnus alalunga,500,missing,uncertain,Thunnus thynnus,KT003909.1,98.4,100.0,0.3,uncertain,similar_species_scores,uncertain
+GQ414571.1,Thunnus alalunga,100,present,uncertain,Thunnus alalunga,EU752222.1,100.0,100.0,0.0,uncertain,similar_species_scores,uncertain
+GQ414571.1,Thunnus alalunga,100,missing,Thunnus thynnus,Thunnus thynnus,KT003909.1,100.0,100.0,3.0,accepted,passes_rule,incorrect
+GQ414571.1,Thunnus alalunga,200,present,Thunnus alalunga,Thunnus alalunga,EU752222.1,99.5,100.0,2.25,accepted,passes_rule,correct
+GQ414571.1,Thunnus alalunga,200,missing,uncertain,Thunnus albacares,PX362995.1,98.0,100.0,0.0,uncertain,similar_species_scores,uncertain
+GQ414571.1,Thunnus alalunga,300,present,Thunnus alalunga,Thunnus alalunga,EU752223.1,99.666667,100.0,1.5,accepted,passes_rule,correct
+GQ414571.1,Thunnus alalunga,300,missing,uncertain,Thunnus albacares,PX362995.1,98.666667,100.0,0.0,uncertain,similar_species_scores,uncertain
+GQ414571.1,Thunnus alalunga,500,present,Thunnus alalunga,Thunnus alalunga,FJ605767.1,99.8,100.0,1.8,accepted,passes_rule,correct
+GQ414571.1,Thunnus alalunga,500,missing,uncertain,Thunnus thynnus,KT003909.1,98.6,100.0,0.3,uncertain,similar_species_scores,uncertain
+JN007753.1,Thunnus alalunga,100,present,uncertain,Thunnus alalunga,EU752222.1,100.0,100.0,0.0,uncertain,similar_species_scores,uncertain
+JN007753.1,Thunnus alalunga,100,missing,Thunnus thynnus,Thunnus thynnus,KT003909.1,100.0,100.0,3.0,accepted,passes_rule,incorrect
+JN007753.1,Thunnus alalunga,200,present,Thunnus alalunga,Thunnus alalunga,EU752222.1,100.0,100.0,2.25,accepted,passes_rule,correct
+JN007753.1,Thunnus alalunga,200,missing,uncertain,Thunnus albacares,PX362995.1,98.5,100.0,0.0,uncertain,similar_species_scores,uncertain
+JN007753.1,Thunnus alalunga,300,present,Thunnus alalunga,Thunnus alalunga,EU752222.1,99.666667,100.0,1.5,accepted,passes_rule,correct
+JN007753.1,Thunnus alalunga,300,missing,uncertain,Thunnus albacares,PX362995.1,98.666667,100.0,0.0,uncertain,similar_species_scores,uncertain
+JN007753.1,Thunnus alalunga,500,present,Thunnus alalunga,Thunnus alalunga,EU752222.1,99.8,100.0,1.8,accepted,passes_rule,correct
+JN007753.1,Thunnus alalunga,500,missing,uncertain,Thunnus thynnus,KT003909.1,98.6,100.0,0.3,uncertain,similar_species_scores,uncertain
+KU168658.1,Thunnus thynnus,100,present,Thunnus thynnus,Thunnus thynnus,KT003910.1,100.0,100.0,1.5,accepted,passes_rule,correct
+KU168658.1,Thunnus thynnus,100,missing,uncertain,Thunnus alalunga,EU752222.1,99.0,100.0,0.0,uncertain,similar_species_scores,uncertain
+KU168658.1,Thunnus thynnus,200,present,uncertain,Thunnus alalunga,EU752222.1,99.5,100.0,0.75,uncertain,similar_species_scores,uncertain
+KU168658.1,Thunnus thynnus,200,missing,uncertain,Thunnus alalunga,EU752222.1,99.5,100.0,0.75,uncertain,similar_species_scores,uncertain
+KU168658.1,Thunnus thynnus,300,present,uncertain,Thunnus alalunga,EU752223.1,99.333333,100.0,0.5,uncertain,similar_species_scores,uncertain
+KU168658.1,Thunnus thynnus,300,missing,uncertain,Thunnus alalunga,EU752223.1,99.333333,100.0,0.5,uncertain,similar_species_scores,uncertain
+KU168658.1,Thunnus thynnus,500,present,Thunnus alalunga,Thunnus alalunga,FJ605767.1,99.6,100.0,1.5,accepted,passes_rule,incorrect
+KU168658.1,Thunnus thynnus,500,missing,Thunnus alalunga,Thunnus alalunga,FJ605767.1,99.6,100.0,1.5,accepted,passes_rule,incorrect
+MW714736.1,Thunnus thynnus,100,present,Thunnus thynnus,Thunnus thynnus,KT003910.1,99.0,100.0,1.5,accepted,passes_rule,correct
+MW714736.1,Thunnus thynnus,100,missing,uncertain,Thunnus alalunga,EU752222.1,98.0,100.0,0.0,uncertain,similar_species_scores,uncertain
+MW714736.1,Thunnus thynnus,200,present,Thunnus thynnus,Thunnus thynnus,KT003910.1,98.5,100.0,2.25,accepted,passes_rule,correct
+MW714736.1,Thunnus thynnus,200,missing,uncertain,Thunnus albacares,PX362995.1,97.0,100.0,0.75,uncertain,low_identity;similar_species_scores,uncertain
+MW714736.1,Thunnus thynnus,300,present,Thunnus thynnus,Thunnus thynnus,KT003910.1,98.0,100.0,1.5,accepted,passes_rule,correct
+MW714736.1,Thunnus thynnus,300,missing,uncertain,Thunnus albacares,PX362995.1,97.0,100.0,0.5,uncertain,low_identity;similar_species_scores,uncertain
+MW714736.1,Thunnus thynnus,500,present,Thunnus thynnus,Thunnus thynnus,KT003910.1,98.6,100.0,1.2,accepted,passes_rule,correct
+MW714736.1,Thunnus thynnus,500,missing,uncertain,Thunnus albacares,PX362988.1,97.8,100.0,0.0,uncertain,low_identity;similar_species_scores,uncertain
+MW714740.1,Thunnus thynnus,100,present,Thunnus thynnus,Thunnus thynnus,KT003910.1,100.0,100.0,1.5,accepted,passes_rule,correct
+MW714740.1,Thunnus thynnus,100,missing,uncertain,Thunnus alalunga,EU752222.1,99.0,100.0,0.0,uncertain,similar_species_scores,uncertain
+MW714740.1,Thunnus thynnus,200,present,uncertain,Thunnus thynnus,KT003910.1,98.5,100.0,0.75,uncertain,similar_species_scores,uncertain
+MW714740.1,Thunnus thynnus,200,missing,uncertain,Thunnus albacares,PX362995.1,98.0,100.0,0.75,uncertain,similar_species_scores,uncertain
+MW714740.1,Thunnus thynnus,300,present,uncertain,Thunnus thynnus,KT003910.1,98.333333,100.0,0.5,uncertain,similar_species_scores,uncertain
+MW714740.1,Thunnus thynnus,300,missing,uncertain,Thunnus albacares,PX362995.1,98.0,100.0,0.5,uncertain,similar_species_scores,uncertain
+MW714740.1,Thunnus thynnus,500,present,uncertain,Thunnus thynnus,KT003910.1,98.8,100.0,0.6,uncertain,similar_species_scores,uncertain
+MW714740.1,Thunnus thynnus,500,missing,uncertain,Thunnus albacares,PX362988.1,98.4,100.0,0.0,uncertain,similar_species_scores,uncertain
+HM389663.1,Katsuwonus pelamis,100,present,Katsuwonus pelamis,Katsuwonus pelamis,HM389552.1,100.0,100.0,16.5,accepted,passes_rule,correct
+HM389663.1,Katsuwonus pelamis,100,missing,uncertain,Thunnus albacares,PX362989.1,89.0,100.0,1.5,uncertain,low_identity,uncertain
+HM389663.1,Katsuwonus pelamis,200,present,Katsuwonus pelamis,Katsuwonus pelamis,HM389552.1,99.5,100.0,15.75,accepted,passes_rule,correct
+HM389663.1,Katsuwonus pelamis,200,missing,uncertain,Thunnus albacares,PX362989.1,89.0,100.0,0.0,uncertain,low_identity;similar_species_scores,uncertain
+HM389663.1,Katsuwonus pelamis,300,present,Katsuwonus pelamis,Katsuwonus pelamis,HM389552.1,99.666667,100.0,16.0,accepted,passes_rule,correct
+HM389663.1,Katsuwonus pelamis,300,missing,uncertain,Thunnus alalunga,EU752222.1,89.0,100.0,0.5,uncertain,low_identity;similar_species_scores,uncertain
+HM389663.1,Katsuwonus pelamis,500,present,Katsuwonus pelamis,Katsuwonus pelamis,HM389552.1,99.8,100.0,13.8,accepted,passes_rule,correct
+HM389663.1,Katsuwonus pelamis,500,missing,uncertain,Thunnus alalunga,EU752222.1,90.6,100.0,1.2,uncertain,low_identity,uncertain
+HM389665.1,Katsuwonus pelamis,100,present,Katsuwonus pelamis,Katsuwonus pelamis,HM389552.1,100.0,100.0,16.5,accepted,passes_rule,correct
+HM389665.1,Katsuwonus pelamis,100,missing,uncertain,Thunnus albacares,PX362989.1,89.0,100.0,1.5,uncertain,low_identity,uncertain
+HM389665.1,Katsuwonus pelamis,200,present,Katsuwonus pelamis,Katsuwonus pelamis,HM389552.1,100.0,100.0,16.5,accepted,passes_rule,correct
+HM389665.1,Katsuwonus pelamis,200,missing,uncertain,Thunnus albacares,PX362989.1,89.0,100.0,0.75,uncertain,low_identity;similar_species_scores,uncertain
+HM389665.1,Katsuwonus pelamis,300,present,Katsuwonus pelamis,Katsuwonus pelamis,HM389553.1,100.0,100.0,17.0,accepted,passes_rule,correct
+HM389665.1,Katsuwonus pelamis,300,missing,uncertain,Thunnus alalunga,EU752222.1,88.666667,100.0,0.5,uncertain,low_identity;similar_species_scores,uncertain
+HM389665.1,Katsuwonus pelamis,500,present,Katsuwonus pelamis,Katsuwonus pelamis,HM389553.1,99.8,100.0,14.4,accepted,passes_rule,correct
+HM389665.1,Katsuwonus pelamis,500,missing,uncertain,Thunnus alalunga,EU752222.1,90.2,100.0,0.6,uncertain,low_identity;similar_species_scores,uncertain
+HM389723.1,Katsuwonus pelamis,100,present,Katsuwonus pelamis,Katsuwonus pelamis,HM389552.1,100.0,100.0,16.5,accepted,passes_rule,correct
+HM389723.1,Katsuwonus pelamis,100,missing,uncertain,Thunnus albacares,PX362989.1,89.0,100.0,1.5,uncertain,low_identity,uncertain
+HM389723.1,Katsuwonus pelamis,200,present,Katsuwonus pelamis,Katsuwonus pelamis,HM389552.1,100.0,100.0,16.5,accepted,passes_rule,correct
+HM389723.1,Katsuwonus pelamis,200,missing,uncertain,Thunnus albacares,PX362989.1,89.0,100.0,0.75,uncertain,low_identity;similar_species_scores,uncertain
+HM389723.1,Katsuwonus pelamis,300,present,Katsuwonus pelamis,Katsuwonus pelamis,HM389553.1,100.0,100.0,17.0,accepted,passes_rule,correct
+HM389723.1,Katsuwonus pelamis,300,missing,uncertain,Thunnus alalunga,EU752222.1,88.666667,100.0,0.5,uncertain,low_identity;similar_species_scores,uncertain
+HM389723.1,Katsuwonus pelamis,500,present,Katsuwonus pelamis,Katsuwonus pelamis,HM389553.1,99.8,100.0,14.1,accepted,passes_rule,correct
+HM389723.1,Katsuwonus pelamis,500,missing,uncertain,Thunnus alalunga,EU752222.1,90.4,100.0,1.2,uncertain,low_identity,uncertain

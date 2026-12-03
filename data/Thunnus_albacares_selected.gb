@@ -1,0 +1,503 @@
+LOCUS       PX363002                 655 bp    DNA     linear   VRT 30-JUN-2026
+DEFINITION  Thunnus albacares voucher 348_90_Thunnus_albacares cytochrome c
+            oxidase subunit I (COX1) gene, partial cds; mitochondrial.
+ACCESSION   PX363002
+VERSION     PX363002.1
+KEYWORDS    .
+SOURCE      mitochondrion Thunnus albacares (yellowfin tuna)
+  ORGANISM  Thunnus albacares
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Actinopterygii; Neopterygii; Teleostei; Neoteleostei;
+            Acanthomorphata; Pelagiaria; Scombriformes; Scombridae; Thunnus.
+REFERENCE   1  (bases 1 to 655)
+  AUTHORS   Anam,M.C., Khamidah,N., Yasmin,D.A., Amalia,E., Marhendra,A.P.W.,
+            Harlyan,L.I., Wiadnya,D.G.R. and Hariati,A.M.
+  TITLE     DNA Barcoding of Morphologically Unidentified Baby-tuna Caught from
+            Java's Indian Ocean
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 655)
+  AUTHORS   Anam,M.C., Khamidah,N., Yasmin,D.A., Amalia,E., Marhendra,A.P.W.,
+            Harlyan,L.I., Wiadnya,D.G.R. and Hariati,A.M.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (14-SEP-2025) ICHTHYOFAUNA, Depositorium Ichthyologicum
+            Brawijayae, Veteran, Malang, East Java 65145, Indonesia
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..655
+                     /organism="Thunnus albacares"
+                     /organelle="mitochondrion"
+                     /mol_type="genomic DNA"
+                     /specimen_voucher="348_90_Thunnus_albacares"
+                     /db_xref="taxon:8236"
+                     /geo_loc_name="Indonesia: East Java, Malang, Pondokdadap
+                     Fishing Port"
+                     /collection_date="Aug-2025"
+     gene            <1..>655
+                     /gene="COX1"
+     CDS             <1..>655
+                     /gene="COX1"
+                     /codon_start=2
+                     /transl_table=2
+                     /product="cytochrome c oxidase subunit I"
+                     /protein_id="YAE07810.1"
+                     /translation="LYLVFGAWAGMVGTALSLLIRAELSQPGALLGDDQIYNVIVTAH
+                     AFVMIFFMVMPIMIGGFGNWLIPLMIGAPDMAFPRMNNMSFWLLPPSFLLLLASSGVE
+                     AGAGTGWTVYPPLAGNLAHAGASVDLTIFSLHLAGVSSILGAINFITTIINMKPAAIS
+                     QYQTPLFVWAVLITAVLLLLSLPVLAAGITMLLTDRNLNTTFFDPAGGGDPILYQHLF
+                     "
+ORIGIN      
+        1 cctttatcta gtattcggtg catgagctgg aatagttggc acggccttaa gcttgctcat
+       61 ccgagctgaa ctaagccaac caggtgccct tcttggggac gaccagatct acaatgtaat
+      121 cgttacggcc catgccttcg taatgatttt ctttatagta ataccaatta tgattggagg
+      181 atttggaaac tgacttattc ctctaatgat cggagccccc gacatggcat tcccacgaat
+      241 gaacaacatg agcttctgac tccttccccc ctctttcctt ctgctcctag cttcttcagg
+      301 agttgaggct ggagccggaa ccggttgaac agtctaccct ccccttgccg gcaatctggc
+      361 ccacgcaggg gcatcagttg acctaactat tttctcactt cacttagcag gggtttcctc
+      421 aattcttggg gcaattaact tcatcacaac aattatcaat atgaaacctg cagctatttc
+      481 tcagtatcaa acaccactgt ttgtatgagc tgtactaatt acagctgttc ttctcctact
+      541 ttcccttcca gtccttgccg ctggtattac aatgctcctt acagaccgaa acctaaatac
+      601 aaccttcttc gaccctgcag gagggggaga cccaatcctt taccaacatc tattc
+//
+
+LOCUS       PX362998                 655 bp    DNA     linear   VRT 30-JUN-2026
+DEFINITION  Thunnus albacares voucher 348_84_Thunnus_albacares cytochrome c
+            oxidase subunit I (COX1) gene, partial cds; mitochondrial.
+ACCESSION   PX362998
+VERSION     PX362998.1
+KEYWORDS    .
+SOURCE      mitochondrion Thunnus albacares (yellowfin tuna)
+  ORGANISM  Thunnus albacares
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Actinopterygii; Neopterygii; Teleostei; Neoteleostei;
+            Acanthomorphata; Pelagiaria; Scombriformes; Scombridae; Thunnus.
+REFERENCE   1  (bases 1 to 655)
+  AUTHORS   Anam,M.C., Khamidah,N., Yasmin,D.A., Amalia,E., Marhendra,A.P.W.,
+            Harlyan,L.I., Wiadnya,D.G.R. and Hariati,A.M.
+  TITLE     DNA Barcoding of Morphologically Unidentified Baby-tuna Caught from
+            Java's Indian Ocean
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 655)
+  AUTHORS   Anam,M.C., Khamidah,N., Yasmin,D.A., Amalia,E., Marhendra,A.P.W.,
+            Harlyan,L.I., Wiadnya,D.G.R. and Hariati,A.M.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (14-SEP-2025) ICHTHYOFAUNA, Depositorium Ichthyologicum
+            Brawijayae, Veteran, Malang, East Java 65145, Indonesia
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..655
+                     /organism="Thunnus albacares"
+                     /organelle="mitochondrion"
+                     /mol_type="genomic DNA"
+                     /specimen_voucher="348_84_Thunnus_albacares"
+                     /db_xref="taxon:8236"
+                     /geo_loc_name="Indonesia: East Java, Malang, Pondokdadap
+                     Fishing Port"
+                     /collection_date="Aug-2025"
+     gene            <1..>655
+                     /gene="COX1"
+     CDS             <1..>655
+                     /gene="COX1"
+                     /codon_start=2
+                     /transl_table=2
+                     /product="cytochrome c oxidase subunit I"
+                     /protein_id="YAE07806.1"
+                     /translation="LYLVFGAWAGMVGTALSLLIRAELSQPGALLGDDQIYNVIVTAH
+                     AFVMIFFMVMPIMIGGFGNWLIPLMIGAPDMAFPRMNNMSFWLLPPSFLLLLASSGVE
+                     AGAGTGWTVYPPLAGNLAHAGASVDLTIFSLHLAGVSSILGAINFITTIINMKPAAIS
+                     QYQTPLFVWAVLITAVLLLLSLPVLAAGITMLLTDRNLNTTFFDPAGGGDPILYQHLF
+                     "
+ORIGIN      
+        1 cctttatcta gtattcggtg catgagctgg aatagttggc acggccttaa gcttgctcat
+       61 ccgagctgaa ctaagccaac caggtgccct tcttggggac gaccagatct acaatgtaat
+      121 cgttacggcc catgccttcg taatgatttt ctttatagta ataccaatta tgattggagg
+      181 atttggaaac tgacttattc ctctaatgat cggagccccc gacatggcat tcccacgaat
+      241 gaacaacatg agcttctgac tccttccccc ctctttcctt ctgctcctag cttcttcagg
+      301 agttgaggct ggagccggaa ccggttgaac agtctaccct ccccttgccg gcaacctggc
+      361 ccacgcaggg gcatcagttg acctaactat tttctcactt cacttagcag gggtttcctc
+      421 aattcttggg gcaattaact tcatcacaac aattatcaat atgaagcctg cagccatttc
+      481 tcagtatcaa acaccactgt ttgtatgagc tgtactaatt acagctgttc ttctcctact
+      541 ttcccttcca gtccttgccg ctggtattac aatgctcctt acagaccgaa acctaaatac
+      601 aaccttcttc gaccctgcag gagggggaga cccaatcctt taccaacacc tattc
+//
+
+LOCUS       PX362997                 655 bp    DNA     linear   VRT 30-JUN-2026
+DEFINITION  Thunnus albacares voucher 348_78_Thunnus_albacares cytochrome c
+            oxidase subunit I (COX1) gene, partial cds; mitochondrial.
+ACCESSION   PX362997
+VERSION     PX362997.1
+KEYWORDS    .
+SOURCE      mitochondrion Thunnus albacares (yellowfin tuna)
+  ORGANISM  Thunnus albacares
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Actinopterygii; Neopterygii; Teleostei; Neoteleostei;
+            Acanthomorphata; Pelagiaria; Scombriformes; Scombridae; Thunnus.
+REFERENCE   1  (bases 1 to 655)
+  AUTHORS   Anam,M.C., Khamidah,N., Yasmin,D.A., Amalia,E., Marhendra,A.P.W.,
+            Harlyan,L.I., Wiadnya,D.G.R. and Hariati,A.M.
+  TITLE     DNA Barcoding of Morphologically Unidentified Baby-tuna Caught from
+            Java's Indian Ocean
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 655)
+  AUTHORS   Anam,M.C., Khamidah,N., Yasmin,D.A., Amalia,E., Marhendra,A.P.W.,
+            Harlyan,L.I., Wiadnya,D.G.R. and Hariati,A.M.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (14-SEP-2025) ICHTHYOFAUNA, Depositorium Ichthyologicum
+            Brawijayae, Veteran, Malang, East Java 65145, Indonesia
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..655
+                     /organism="Thunnus albacares"
+                     /organelle="mitochondrion"
+                     /mol_type="genomic DNA"
+                     /specimen_voucher="348_78_Thunnus_albacares"
+                     /db_xref="taxon:8236"
+                     /geo_loc_name="Indonesia: East Java, Malang, Pondokdadap
+                     Fishing Port"
+                     /collection_date="Aug-2025"
+     gene            <1..>655
+                     /gene="COX1"
+     CDS             <1..>655
+                     /gene="COX1"
+                     /codon_start=2
+                     /transl_table=2
+                     /product="cytochrome c oxidase subunit I"
+                     /protein_id="YAE07805.1"
+                     /translation="LYLVFGAWAGMVGTALSLLIRAELSQPGALLGDDQIYNVIVTAH
+                     AFVMIFFMVMPIMIGGFGNWLIPLMIGAPDMAFPRMNNMSFWLLPPSFLLLLASSGVE
+                     AGAGTGWTVYPPLAGNLAHAGASVDLTIFSLHLTGVSSILGAINFITTIINMKPAAIS
+                     QYQTPLFVWAVLITAVLLLLSLPVLAAGITMLLTDRNLNTTFFDPAGGGDPILYQHLF
+                     "
+ORIGIN      
+        1 cctttatcta gtattcggtg catgagctgg aatagttggc acggccttaa gcttgctcat
+       61 ccgagctgaa ctaagccaac caggtgccct tcttggggac gaccagatct acaatgtaat
+      121 cgttacggcc catgccttcg taatgatttt ctttatagta ataccaatta tgattggagg
+      181 atttggaaac tgacttattc ctctaatgat cggagccccc gacatggcat tcccacgaat
+      241 gaacaacatg agcttctgac tccttccccc ctctttcctt ctgctcctag cttcttcagg
+      301 agttgaggct ggagccggaa ccggttgaac agtctaccct ccccttgccg gcaacctggc
+      361 ccacgcaggg gcatcagttg acctaactat tttctcactt cacttaacag gggtttcctc
+      421 aattcttggg gcaattaact tcatcacaac aattatcaat atgaaacctg cagctatttc
+      481 tcagtatcaa acaccactgt ttgtatgagc tgtactaatt acagctgttc ttctcctact
+      541 ttcccttcca gtccttgccg ctggtattac aatgctcctt acagaccgaa acctaaatac
+      601 aaccttcttc gaccctgcag gagggggaga cccaatcctt taccaacacc tattc
+//
+
+LOCUS       PX362995                 655 bp    DNA     linear   VRT 30-JUN-2026
+DEFINITION  Thunnus albacares voucher 348_66_Thunnus_albacares cytochrome c
+            oxidase subunit I (COX1) gene, partial cds; mitochondrial.
+ACCESSION   PX362995
+VERSION     PX362995.1
+KEYWORDS    .
+SOURCE      mitochondrion Thunnus albacares (yellowfin tuna)
+  ORGANISM  Thunnus albacares
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Actinopterygii; Neopterygii; Teleostei; Neoteleostei;
+            Acanthomorphata; Pelagiaria; Scombriformes; Scombridae; Thunnus.
+REFERENCE   1  (bases 1 to 655)
+  AUTHORS   Anam,M.C., Khamidah,N., Yasmin,D.A., Amalia,E., Marhendra,A.P.W.,
+            Harlyan,L.I., Wiadnya,D.G.R. and Hariati,A.M.
+  TITLE     DNA Barcoding of Morphologically Unidentified Baby-tuna Caught from
+            Java's Indian Ocean
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 655)
+  AUTHORS   Anam,M.C., Khamidah,N., Yasmin,D.A., Amalia,E., Marhendra,A.P.W.,
+            Harlyan,L.I., Wiadnya,D.G.R. and Hariati,A.M.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (14-SEP-2025) ICHTHYOFAUNA, Depositorium Ichthyologicum
+            Brawijayae, Veteran, Malang, East Java 65145, Indonesia
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..655
+                     /organism="Thunnus albacares"
+                     /organelle="mitochondrion"
+                     /mol_type="genomic DNA"
+                     /specimen_voucher="348_66_Thunnus_albacares"
+                     /db_xref="taxon:8236"
+                     /geo_loc_name="Indonesia: East Java, Malang, Pondokdadap
+                     Fishing Port"
+                     /collection_date="Aug-2025"
+     gene            <1..>655
+                     /gene="COX1"
+     CDS             <1..>655
+                     /gene="COX1"
+                     /codon_start=2
+                     /transl_table=2
+                     /product="cytochrome c oxidase subunit I"
+                     /protein_id="YAE07803.1"
+                     /translation="LYLVFGAWAGMVGTALSLLIRAELSQPGALLGDDQIYNVIVTAH
+                     AFVMIFFMVMPIMIGGFGNWLIPLMIGAPDMAFPRMNNMSFWLLPPSFLLLLASSGVE
+                     AGAGTGWTVYPPLAGNLAHAGASVDLTIFSLHLAGVSSILGAINFITTIINMKPAAIS
+                     QYQTPLFVWAVLITAVLLLLSLPVLAAGITMLLTDRNLNTTFFDPAGGGDPILYQHLF
+                     "
+ORIGIN      
+        1 cctttatcta gtattcggtg catgagctgg aatagttggc acggccttaa gcttgctcat
+       61 ccgagctgaa ctaagccaac caggtgccct tcttggggac gaccagatct acaatgtaat
+      121 cgttacggcc catgccttcg taatgatttt ctttatagta ataccaatta tgattggagg
+      181 atttggaaac tgacttattc ctctaatgat cggagccccc gacatggcat tcccacgaat
+      241 gaacaacatg agcttctgac tccttccccc ctctttcctt ctgctcctag cttcttcagg
+      301 agttgaggct ggagccggaa ccggttgaac agtctaccct ccccttgccg gcaacctggc
+      361 ccacgcaggg gcatcagttg acctaactat tttctcactt cacttagcag gggtttcctc
+      421 aattcttggg gcaattaact tcatcacaac aattatcaat atgaaacctg cagctatttc
+      481 tcagtatcaa acaccactgt ttgtatgagc tgtactaatt acagctgttc ttctcctact
+      541 ttcccttcca gtcctagccg ctggtattac aatgctcctt acagaccgaa acctaaatac
+      601 aaccttcttc gaccctgcag gagggggaga cccaatcctt taccaacacc tattc
+//
+
+LOCUS       PX362989                 655 bp    DNA     linear   VRT 30-JUN-2026
+DEFINITION  Thunnus albacares voucher 348_11_Thunnus_albacares cytochrome c
+            oxidase subunit I (COX1) gene, partial cds; mitochondrial.
+ACCESSION   PX362989
+VERSION     PX362989.1
+KEYWORDS    .
+SOURCE      mitochondrion Thunnus albacares (yellowfin tuna)
+  ORGANISM  Thunnus albacares
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Actinopterygii; Neopterygii; Teleostei; Neoteleostei;
+            Acanthomorphata; Pelagiaria; Scombriformes; Scombridae; Thunnus.
+REFERENCE   1  (bases 1 to 655)
+  AUTHORS   Anam,M.C., Khamidah,N., Yasmin,D.A., Amalia,E., Marhendra,A.P.W.,
+            Harlyan,L.I., Wiadnya,D.G.R. and Hariati,A.M.
+  TITLE     DNA Barcoding of Morphologically Unidentified Baby-tuna Caught from
+            Java's Indian Ocean
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 655)
+  AUTHORS   Anam,M.C., Khamidah,N., Yasmin,D.A., Amalia,E., Marhendra,A.P.W.,
+            Harlyan,L.I., Wiadnya,D.G.R. and Hariati,A.M.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (14-SEP-2025) ICHTHYOFAUNA, Depositorium Ichthyologicum
+            Brawijayae, Veteran, Malang, East Java 65145, Indonesia
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..655
+                     /organism="Thunnus albacares"
+                     /organelle="mitochondrion"
+                     /mol_type="genomic DNA"
+                     /specimen_voucher="348_11_Thunnus_albacares"
+                     /db_xref="taxon:8236"
+                     /geo_loc_name="Indonesia: East Java, Malang, Pondokdadap
+                     Fishing Port"
+                     /collection_date="Aug-2025"
+     gene            <1..>655
+                     /gene="COX1"
+     CDS             <1..>655
+                     /gene="COX1"
+                     /codon_start=2
+                     /transl_table=2
+                     /product="cytochrome c oxidase subunit I"
+                     /protein_id="YAE07797.1"
+                     /translation="LYLVFGAWAGMVGTALSLLIRAELSQPGALLGDDQIYNVIVTAH
+                     AFVMIFFMVMPIMIGGFGNWLIPLMIGAPDMAFPRMNNMSFWLLPPSFLLLLASSGVE
+                     AGAGTGWTVYPPLAGNLAHAGASVDLTIFSLHLAGVSSILGAINFITTIINMKPAAIS
+                     QYQTPLFVWAVLITAVLLLLSLPVLAAGITMLLTDRNLNTTFFDPAGGGDPILYQHLF
+                     "
+ORIGIN      
+        1 cctttatcta gtattcggtg catgagctgg aatagttggc acggccttaa gcttgctcat
+       61 ccgagctgaa ctaagccaac caggtgccct tcttggggac gaccagatct acaatgtaat
+      121 cgttacggcc catgccttcg taatgatttt ctttatagta ataccaatta tgattggagg
+      181 atttggaaac tgacttattc ctctaatgat cggagccccc gacatggcat tcccacgaat
+      241 gaacaacatg agcttctgac tccttccccc ctctttcctt ctactcctag cttcttcagg
+      301 agttgaggct ggagccggaa ccggttgaac agtctaccct ccccttgccg gcaacctggc
+      361 ccacgcaggg gcatcagttg acctaactat tttctcactt cacttagcag gggtttcctc
+      421 aattcttggg gcaattaact tcatcacaac aattatcaat atgaaacctg cagctatttc
+      481 tcagtatcaa acaccactgt ttgtatgagc tgtactaatt acagctgttc ttctcctact
+      541 ttcccttcca gtccttgccg ctggtattac aatgctcctt acagaccgaa acctaaatac
+      601 aaccttcttc gaccctgcag gagggggaga cccaatcctt taccaacacc tattc
+//
+
+LOCUS       PX362988                 655 bp    DNA     linear   VRT 30-JUN-2026
+DEFINITION  Thunnus albacares voucher 348_10_Thunnus_albacares cytochrome c
+            oxidase subunit I (COX1) gene, partial cds; mitochondrial.
+ACCESSION   PX362988
+VERSION     PX362988.1
+KEYWORDS    .
+SOURCE      mitochondrion Thunnus albacares (yellowfin tuna)
+  ORGANISM  Thunnus albacares
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Actinopterygii; Neopterygii; Teleostei; Neoteleostei;
+            Acanthomorphata; Pelagiaria; Scombriformes; Scombridae; Thunnus.
+REFERENCE   1  (bases 1 to 655)
+  AUTHORS   Anam,M.C., Khamidah,N., Yasmin,D.A., Amalia,E., Marhendra,A.P.W.,
+            Harlyan,L.I., Wiadnya,D.G.R. and Hariati,A.M.
+  TITLE     DNA Barcoding of Morphologically Unidentified Baby-tuna Caught from
+            Java's Indian Ocean
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 655)
+  AUTHORS   Anam,M.C., Khamidah,N., Yasmin,D.A., Amalia,E., Marhendra,A.P.W.,
+            Harlyan,L.I., Wiadnya,D.G.R. and Hariati,A.M.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (14-SEP-2025) ICHTHYOFAUNA, Depositorium Ichthyologicum
+            Brawijayae, Veteran, Malang, East Java 65145, Indonesia
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..655
+                     /organism="Thunnus albacares"
+                     /organelle="mitochondrion"
+                     /mol_type="genomic DNA"
+                     /specimen_voucher="348_10_Thunnus_albacares"
+                     /db_xref="taxon:8236"
+                     /geo_loc_name="Indonesia: East Java, Malang, Pondokdadap
+                     Fishing Port"
+                     /collection_date="Aug-2025"
+     gene            <1..>655
+                     /gene="COX1"
+     CDS             <1..>655
+                     /gene="COX1"
+                     /codon_start=2
+                     /transl_table=2
+                     /product="cytochrome c oxidase subunit I"
+                     /protein_id="YAE07796.1"
+                     /translation="LYLVFGAWAGMVGTALSLLIRAELSQPGALLGDDQIYNVIVTAH
+                     AFVMIFFMVMPIMIGGFGNWLIPLMIGAPDMAFPRMNNMSFWLLPPSFLLLLASSGVE
+                     AGAGTGWTVYPPLAGNLAHAGASVDLTIFSLHLAGVSSILGAINFITTIINMKPAAIS
+                     QYQTPLFVWAVLITAVLLLLSLPVLAAGITMLLTDRNLNTTFFDPAGGGDPILYQHLF
+                     "
+ORIGIN      
+        1 cctttatcta gtattcggtg catgagctgg aatagttggc acggccttaa gcttgctcat
+       61 ccgagctgaa ctaagccaac caggtgccct tcttggggac gaccagatct acaatgtaat
+      121 cgttacggcc catgccttcg taatgatttt ctttatagta ataccaatta tgattggagg
+      181 atttggaaac tgacttattc ctctaatgat cggagccccc gacatggcat tcccacgaat
+      241 gaacaacatg agcttctgac tccttccccc ctctttcctt ctgctcctag cttcttcagg
+      301 agttgaggct ggagccggaa ccggttgaac agtctaccca ccccttgccg gcaacctggc
+      361 ccacgcaggg gcatcagttg acctaactat tttctcactt cacttagcag gggtttcctc
+      421 aattcttggg gcaattaact tcatcacaac aattatcaat atgaaacctg cagctatttc
+      481 tcagtatcaa acaccactgt ttgtatgagc tgtactaatt acagctgttc ttctcctact
+      541 ttcccttcca gtccttgccg ctggtattac aatgctcctt acagaccgaa acctaaatac
+      601 aaccttcttc gaccctgcag gagggggaga cccaatcctt taccaacacc tattc
+//
+
+LOCUS       PX362982                 655 bp    DNA     linear   VRT 30-JUN-2026
+DEFINITION  Thunnus albacares voucher 348_02_Thunnus_albacares cytochrome c
+            oxidase subunit I (COX1) gene, partial cds; mitochondrial.
+ACCESSION   PX362982
+VERSION     PX362982.1
+KEYWORDS    .
+SOURCE      mitochondrion Thunnus albacares (yellowfin tuna)
+  ORGANISM  Thunnus albacares
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Actinopterygii; Neopterygii; Teleostei; Neoteleostei;
+            Acanthomorphata; Pelagiaria; Scombriformes; Scombridae; Thunnus.
+REFERENCE   1  (bases 1 to 655)
+  AUTHORS   Anam,M.C., Khamidah,N., Yasmin,D.A., Amalia,E., Marhendra,A.P.W.,
+            Harlyan,L.I., Wiadnya,D.G.R. and Hariati,A.M.
+  TITLE     DNA Barcoding of Morphologically Unidentified Baby-tuna Caught from
+            Java's Indian Ocean
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 655)
+  AUTHORS   Anam,M.C., Khamidah,N., Yasmin,D.A., Amalia,E., Marhendra,A.P.W.,
+            Harlyan,L.I., Wiadnya,D.G.R. and Hariati,A.M.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (14-SEP-2025) ICHTHYOFAUNA, Depositorium Ichthyologicum
+            Brawijayae, Veteran, Malang, East Java 65145, Indonesia
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..655
+                     /organism="Thunnus albacares"
+                     /organelle="mitochondrion"
+                     /mol_type="genomic DNA"
+                     /specimen_voucher="348_02_Thunnus_albacares"
+                     /db_xref="taxon:8236"
+                     /geo_loc_name="Indonesia: East Java, Malang, Pondokdadap
+                     Fishing Port"
+                     /collection_date="Aug-2025"
+     gene            <1..>655
+                     /gene="COX1"
+     CDS             <1..>655
+                     /gene="COX1"
+                     /codon_start=2
+                     /transl_table=2
+                     /product="cytochrome c oxidase subunit I"
+                     /protein_id="YAE07790.1"
+                     /translation="LYLVFGAWAGMVGTALSLLIRDELSQPGALIGDDQIYNVIVTAH
+                     AFMMIFFMVMPIMIGGCGNWLIPLMIGAPDMAFPRMNNMSFWLLPPSFLLLLAYSGVE
+                     AGAGTGWTVYPPLAGNLAHAGASVDLTIFSLHLAGVSSILGAINFITTIINMKPAAIS
+                     QYQTPLFEWAELITAVLLLLSLPVLAAGITMLLTDRNLNTTFFDPAGGGDPILYQHLF
+                     "
+ORIGIN      
+        1 cctttatcta gtattcggtg catgagctgg aatagttggc acggccttaa gcttgctcat
+       61 ccgagatgaa ctaagccaac caggtgccct tattggggac gaccagatct acaatgtaat
+      121 cgttacggcc cacgccttca taatgatttt ctttatagta ataccaatta tgattggagg
+      181 atgtggaaac tgacttattc ctctaatgat cggagccccc gacatggcat tcccacgaat
+      241 gaacaacatg agcttctgac tccttccccc ctctttcctt ctgctcctag cttattcagg
+      301 agttgaggct ggagccggaa ccggttgaac agtctaccct ccccttgccg gcaacctggc
+      361 ccacgcaggg gcatcagttg acctaactat tttctcactt cacttagcag gggtttcctc
+      421 aattcttggg gcaattaact tcatcacaac aattatcaat atgaaacctg cagctatttc
+      481 tcagtatcaa acaccactgt ttgaatgagc tgaactaatt acagctgttc ttctcctact
+      541 ttcccttcca gtccttgccg ctggtattac aatgctcctt acagaccgaa acctaaatac
+      601 aaccttcttc gaccctgcag gagggggaga cccaatcctt taccaacacc tattc
+//
+
+LOCUS       PX362961                 613 bp    DNA     linear   VRT 30-JUN-2026
+DEFINITION  Thunnus albacares voucher 348_92_Thunnus_albacares cytochrome c
+            oxidase subunit I (COX1) gene, partial cds; mitochondrial.
+ACCESSION   PX362961
+VERSION     PX362961.1
+KEYWORDS    .
+SOURCE      mitochondrion Thunnus albacares (yellowfin tuna)
+  ORGANISM  Thunnus albacares
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Actinopterygii; Neopterygii; Teleostei; Neoteleostei;
+            Acanthomorphata; Pelagiaria; Scombriformes; Scombridae; Thunnus.
+REFERENCE   1  (bases 1 to 613)
+  AUTHORS   Anam,M.C., Khamidah,N., Yasmin,D.A., Amalia,E., Marhendra,A.P.W.,
+            Harlyan,L.I., Wiadnya,D.G.R. and Hariati,A.M.
+  TITLE     DNA Barcoding of Morphologically Unidentified Baby-tuna Caught from
+            Java's Indian Ocean
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 613)
+  AUTHORS   Anam,M.C., Khamidah,N., Yasmin,D.A., Amalia,E., Marhendra,A.P.W.,
+            Harlyan,L.I., Wiadnya,D.G.R. and Hariati,A.M.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (14-SEP-2025) ICHTHYOFAUNA, Depositorium Ichthyologicum
+            Brawijayae, Veteran, Malang, East Java 65145, Indonesia
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..613
+                     /organism="Thunnus albacares"
+                     /organelle="mitochondrion"
+                     /mol_type="genomic DNA"
+                     /specimen_voucher="348_92_Thunnus_albacares"
+                     /db_xref="taxon:8236"
+                     /geo_loc_name="Indonesia: East Java, Malang, Pondokdadap
+                     Fishing Port"
+                     /collection_date="06-Aug-2025"
+     gene            <1..>613
+                     /gene="COX1"
+     CDS             <1..>613
+                     /gene="COX1"
+                     /codon_start=2
+                     /transl_table=2
+                     /product="cytochrome c oxidase subunit I"
+                     /protein_id="YAE07586.1"
+                     /translation="ALSLLIRAELSQPGALLGDDQIYNVIVTAHAFVMIFFMVMPIMI
+                     GGFGNWLIPLMIGAPDMAFPRMNNMSFWLLPPSFLLLLASSGVEAGAGTGWTVYPPLA
+                     GNLAHAGASVDLTIFSLHLAGVSSILGAINFITTIINMKPAAISQYQTPLFVWAVLIT
+                     AVLLLLSLPVLAAGITMLLTDRNLNTTFFDPAGGGDPILYQHLF"
+ORIGIN      
+        1 ggccttaagc ttgctcatcc gagctgaact aagccaacca ggtgcccttc ttggggacga
+       61 ccagatctac aatgtaatcg ttacggccca tgccttcgta atgattttct ttatagtaat
+      121 accaattatg attggaggat ttggaaactg acttattcct ctaatgatcg gagcccccga
+      181 catggcattc ccacgaatga acaacatgag cttctgactc cttcccccct ctttccttct
+      241 gctcctagct tcttcaggag ttgaggctgg agccggaacc ggttgaacag tctaccctcc
+      301 ccttgccggc aacctggccc acgcaggggc atcagttgac ctaactattt tctcacttca
+      361 cttagcaggg gtttcctcaa ttcttggggc aattaacttc atcacaacaa ttatcaatat
+      421 gaaacctgca gctatttctc agtatcaaac accactgttt gtatgagctg tactaattac
+      481 agctgttctt ctcctacttt cccttccagt ccttgccgct ggtattacaa tgctccttac
+      541 agaccgaaac ctaaatacaa ccttcttcga ccctgcagga gggggagacc caatccttta
+      601 ccaacaccta ttc
+//
+

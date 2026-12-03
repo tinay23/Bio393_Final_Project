@@ -1,0 +1,482 @@
+LOCUS       MN893173                 640 bp    DNA     linear   VRT 14-JAN-2020
+DEFINITION  Thunnus obesus isolate BZ16 cytochrome c oxidase subunit I (COI)
+            gene, partial cds; mitochondrial.
+ACCESSION   MN893173
+VERSION     MN893173.1
+KEYWORDS    .
+SOURCE      mitochondrion Thunnus obesus (bigeye tuna)
+  ORGANISM  Thunnus obesus
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Actinopterygii; Neopterygii; Teleostei; Neoteleostei;
+            Acanthomorphata; Pelagiaria; Scombriformes; Scombridae; Thunnus.
+REFERENCE   1  (bases 1 to 640)
+  AUTHORS   Xiong,X., Huang,M., Xu,W., Yuan,F. and Xiong,X.
+  TITLE     Species identification of the common fish products sold on Chinese
+            market using DNA barcoding technique
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 640)
+  AUTHORS   Xiong,X., Huang,M., Xu,W., Yuan,F. and Xiong,X.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (28-DEC-2019) College of Food Science and Light Industry,
+            Nanjing Tech University, No. 30 Puzhu Road, Nanjing, Jiangsu
+            211816, China
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..640
+                     /organism="Thunnus obesus"
+                     /organelle="mitochondrion"
+                     /mol_type="genomic DNA"
+                     /isolate="BZ16"
+                     /db_xref="taxon:8241"
+                     /geo_loc_name="China"
+                     /collection_date="11-Apr-2018"
+     gene            <1..>640
+                     /gene="COI"
+     CDS             <1..>640
+                     /gene="COI"
+                     /codon_start=2
+                     /transl_table=2
+                     /product="cytochrome c oxidase subunit I"
+                     /protein_id="QHD40428.1"
+                     /translation="LYLVFGAWAGMVGTALSLLIRAELSQPGALLGDDQIYNVIVTAH
+                     AFVMIFFMVMPIMIGGFGNWLIPLMIGAPDMAFPRMNNMSFWLLPPSFLLLLASSGVE
+                     AGAGTGWTVYPPLAGNLAHAGASVDLTIFSLHLAGVSSILGAINFITTIINMKPAAIS
+                     QYQTPLFVWAVLITAVLLLLSLPVLAAGITMLLTDRNLNTTFFDPAGGGDPIL"
+ORIGIN      
+        1 cctctatcta gtattcggtg catgagctgg aatagttggc acggccttaa gcttgctcat
+       61 ccgagctgaa ctaagccaac caggtgccct tcttggggac gaccagatct acaatgtaat
+      121 cgttacggcc catgccttcg taatgatttt ctttatagta ataccaatta tgattggagg
+      181 atttggaaac tgacttattc ctctaatgat cggagccccc gacatggcat tcccacgaat
+      241 gaacaacatg agcttctgac tccttccccc ctctttcctt ctgcttctag cttcttcagg
+      301 agttgaggct ggagccggaa ccggttgaac agtctaccct ccccttgccg gcaacctggc
+      361 ccacgcaggg gcatcagttg acctgactat tttctcactg cacttagcag gggtttcctc
+      421 aattcttggg gcaattaact tcatcacaac aattatcaat atgaaacctg cagctatttc
+      481 tcagtaccaa acaccactgt ttgtatgagc tgtactaatt acagctgttc ttctcctact
+      541 ttcccttcca gtccttgccg ctggtattac aatgctcctt acagaccgaa acctaaatac
+      601 aaccttcttc gaccctgcag gagggggaga cccaatcctt
+//
+
+LOCUS       LN908916                 648 bp    DNA     linear   VRT 27-JUN-2018
+DEFINITION  Thunnus obesus mitochondrial partial COI gene for cytochrome
+            oxidase subunit 1, specimen voucher T.OBE5.
+ACCESSION   LN908916
+VERSION     LN908916.1
+KEYWORDS    .
+SOURCE      mitochondrion Thunnus obesus (bigeye tuna)
+  ORGANISM  Thunnus obesus
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Actinopterygii; Neopterygii; Teleostei; Neoteleostei;
+            Acanthomorphata; Pelagiaria; Scombriformes; Scombridae; Thunnus.
+REFERENCE   1
+  AUTHORS   Giusti,A., Castigliego,L., Rubino,R., Gianfaldoni,D., Guidi,A. and
+            Armani,A.
+  TITLE     A Conventional Multiplex PCR assay for the detection of toxic
+            Gemfish species (Ruvettus pretiosus and Lepidocybium
+            flavobrunneum): a simple method to combat health frauds
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 648)
+  AUTHORS   Armani,A.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (18-NOV-2015) Fishlab, University of Pisa, Veterinary
+            Sciences, Viale delle Piagge, 56124, ITALY
+FEATURES             Location/Qualifiers
+     source          1..648
+                     /organism="Thunnus obesus"
+                     /organelle="mitochondrion"
+                     /mol_type="genomic DNA"
+                     /specimen_voucher="T.OBE5"
+                     /db_xref="taxon:8241"
+                     /geo_loc_name="Atlantic Ocean"
+     gene            <2..>648
+                     /gene="COI"
+     CDS             <2..>648
+                     /gene="COI"
+                     /codon_start=1
+                     /transl_table=2
+                     /product="cytochrome oxidase subunit 1"
+                     /protein_id="CUU64489.1"
+                     /db_xref="GOA:A0A160V6A4"
+                     /db_xref="InterPro:IPR000883"
+                     /db_xref="InterPro:IPR023616"
+                     /db_xref="InterPro:IPR036927"
+                     /db_xref="UniProtKB/TrEMBL:A0A160V6A4"
+                     /translation="LWCGAWAGMVGRNLSLLIRAELSQPGALLGDDQIYNVIVTAHAF
+                     VMIFFMVMPIMIGGFGNWLIPLMIGAPDMAFPRMNNMSFWLLPPSFLLLLASSGVEAG
+                     AGTGWTVYPPLAGNLAHAGASVDLTIFSLHLAGVSSILGAINFITTIINMKPAAISQY
+                     QTPLFVWAVLITAVLLLLSLPVLAAGITMLLTDRNLNTTFFHRAGGGDPILYQHLL"
+ORIGIN      
+        1 tctatgatgt ggtgcatgag ctggaatagt tggtcgaaac ttaagcttgc tcatccgagc
+       61 tgaactaagc caaccaggtg cccttcttgg ggacgaccag atctacaatg taatcgttac
+      121 ggcccatgcc ttcgtaatga ttttctttat agtaatacca attatgattg gaggatttgg
+      181 aaactgactt attcctctaa tgatcggagc ccccgacatg gcattcccac gaatgaacaa
+      241 catgagcttc tgactccttc ctccctcttt ccttctgctc ctagcttctt caggagttga
+      301 ggctggagcc ggaaccggtt gaacagtcta ccctcccctt gccggcaacc tggcccacgc
+      361 aggggcatca gttgacctaa ctattttctc acttcactta gcaggggttt cctcaattct
+      421 tggggcaatt aacttcatca caacaattat caatatgaaa cctgcagcta tttctcagta
+      481 tcaaacacca ctgtttgtat gagctgtact aattacagct gttcttctcc tactttccct
+      541 tccagtcctt gccgctggta ttacaatgct ccttacagac cgaaacctaa atacaacctt
+      601 cttccaccgt gcaggagggg gagacccaat cctttaccaa cacctact
+//
+
+LOCUS       KY372226                 634 bp    DNA     linear   VRT 21-DEC-2017
+DEFINITION  Thunnus obesus voucher NS24 cytochrome oxidase subunit 1 (COI)
+            gene, partial cds; mitochondrial.
+ACCESSION   KY372226
+VERSION     KY372226.1
+KEYWORDS    BARCODE.
+SOURCE      mitochondrion Thunnus obesus (bigeye tuna)
+  ORGANISM  Thunnus obesus
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Actinopterygii; Neopterygii; Teleostei; Neoteleostei;
+            Acanthomorphata; Pelagiaria; Scombriformes; Scombridae; Thunnus.
+REFERENCE   1  (bases 1 to 634)
+  AUTHORS   Hou,G. and Xie,S.
+  TITLE     DNA barcodes Perciformes fishes in the South China Sea
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 634)
+  AUTHORS   Hou,G. and Xie,S.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (21-DEC-2016) Chinese of Academy Sciences, institute of
+            hydrobiology, 7# Donghu South Road, Wuhan, Hubei 430072, China
+FEATURES             Location/Qualifiers
+     source          1..634
+                     /organism="Thunnus obesus"
+                     /organelle="mitochondrion"
+                     /mol_type="genomic DNA"
+                     /specimen_voucher="NS24"
+                     /db_xref="BOLD:SCS1244-16.COI-5P"
+                     /db_xref="taxon:8241"
+                     /geo_loc_name="China: Nansha Islands"
+                     /lat_lon="6.917 N 111.75 E"
+                     /collection_date="01-Jul-2012"
+                     /collected_by="Hou Gang"
+                     /identified_by="Gang Hou"
+                     /PCR_primers="fwd_seq: tcaaccaaccacaaagacattggcac,
+                     rev_seq: tagacttctgggtggccaaagaatca"
+     gene            <1..>634
+                     /gene="COI"
+     CDS             <1..>634
+                     /gene="COI"
+                     /codon_start=1
+                     /transl_table=2
+                     /product="cytochrome oxidase subunit 1"
+                     /protein_id="ARI49664.1"
+                     /translation="GAWAGMVGTALSLLIRAELSQPGALLGDDQIYNVIVTAHAFVMI
+                     FFMVMPIMIGGFGNWLIPLMIGAPDMAFPRMNNMSFWLLPPSFLLLLASSGVEAGAGT
+                     GWTVYPPLAGNLAHAGASVDLTIFSLHLAGVSSILGAINFITTIINMKPAAISQYQTP
+                     LFVWAVLITAVLLLLSLPVLAAGITMLLTDRNLNTTFFDPAGGGDPILYQH"
+ORIGIN      
+        1 ggtgcatgag ctggaatagt tggcacggcc ttaagcttgc tcatccgagc tgaactaagc
+       61 caaccaggtg cccttcttgg ggacgaccag atctacaatg taatcgttac ggcccatgcc
+      121 ttcgtaatga ttttctttat agtaatacca attatgattg gaggatttgg aaactgactt
+      181 attcctctaa tgatcggagc ccccgacatg gcattcccac gaatgaacaa catgagcttc
+      241 tgactccttc ccccctcttt ccttctgctt ctagcttctt caggagttga ggctggagcc
+      301 ggaaccggtt gaacagtcta ccctcccctt gccggcaacc tggcccacgc aggggcatca
+      361 gttgacctaa ctattttctc actgcactta gcaggggttt cctcaattct tggggcaatt
+      421 aacttcatca caacaattat caatatgaaa cctgcagcta tttctcagta tcaaacacca
+      481 ctgtttgtat gagctgtact aatcacagct gttcttctcc tactttccct tccagtcctt
+      541 gccgctggta ttacaatgct ccttacagac cgaaacctaa atacaacctt cttcgaccct
+      601 gcaggagggg gagacccaat cctttaccaa cacc
+//
+
+LOCUS       JN644304                 623 bp    DNA     linear   VRT 25-JUL-2016
+DEFINITION  Thunnus obesus voucher Tob-201104-53 cytochrome oxidase subunit 1
+            (COI) gene, partial cds; mitochondrial.
+ACCESSION   JN644304
+VERSION     JN644304.1
+KEYWORDS    .
+SOURCE      mitochondrion Thunnus obesus (bigeye tuna)
+  ORGANISM  Thunnus obesus
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Actinopterygii; Neopterygii; Teleostei; Neoteleostei;
+            Acanthomorphata; Pelagiaria; Scombriformes; Scombridae; Thunnus.
+REFERENCE   1  (bases 1 to 623)
+  AUTHORS   Wang,Z., Guo,Y., Liu,X. and Liu,C.
+  TITLE     DNA barcoding of tunas from South China Sea
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 623)
+  AUTHORS   Wang,Z., Guo,Y., Liu,X. and Liu,C.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (02-SEP-2011) Fisheries College, Guangdong Ocean
+            University, No. 40, JieFang Eastern Street, Zhanjiang, Guangdong
+            524025, China
+FEATURES             Location/Qualifiers
+     source          1..623
+                     /organism="Thunnus obesus"
+                     /organelle="mitochondrion"
+                     /mol_type="genomic DNA"
+                     /isolation_source="South China Sea"
+                     /specimen_voucher="Tob-201104-53"
+                     /db_xref="taxon:8241"
+     gene            <1..>623
+                     /gene="COI"
+     CDS             <1..>623
+                     /gene="COI"
+                     /codon_start=1
+                     /transl_table=2
+                     /product="cytochrome oxidase subunit 1"
+                     /protein_id="AET07173.1"
+                     /translation="GTALSLLIRAELSQPGALLGDDQIYNVIVTAHAFVMIFFMVMPI
+                     MIGGFGNWLIPLMIGAPDMAFPRMNNMSFWLLPPSFLLLLASSGVEAGAGTGWTVYPP
+                     LAGNLAHAGASVDLTIFSLHLAGVSSILGAINFITTIINMKPAAISQYQTPLFVWAVL
+                     ITAVLLLLSLPVLAAGITMLLTDRNLNTTFFDPAGGGDPILYQHLFW"
+ORIGIN      
+        1 ggcacggcct taagcttgct catccgagct gaactaagcc aaccaggtgc ccttcttggg
+       61 gacgaccaga tctacaatgt aatcgttacg gcccatgcct tcgtaatgat tttctttata
+      121 gtaataccaa ttatgattgg aggatttgga aactgactta ttcctctaat gatcggagcc
+      181 cccgacatgg cattcccacg aatgaacaac atgagcttct gactccttcc cccctctttc
+      241 cttctgcttc tagcttcttc aggagttgag gctggagccg gaaccggttg aacagtctac
+      301 cctccccttg ccggcaacct ggcccacgca ggggcatcag ttgacctaac tattttctca
+      361 ctgcacttag caggggtttc ctcaattctt ggggcaatta acttcatcac aacaattatc
+      421 aatatgaaac ctgcagctat ttctcagtat caaacaccac tgtttgtttg agctgtacta
+      481 attacagctg ttcttctcct actttccctt ccagtccttg ccgctggtat tacaatgctc
+      541 cttacagacc gaaacctaaa tacaaccttc ttcgaccctg caggaggggg agacccaatc
+      601 ctttaccaac acctattctg att
+//
+
+LOCUS       HQ611138                 657 bp    DNA     linear   VRT 25-JUL-2016
+DEFINITION  Thunnus obesus voucher 09016A cytochrome oxidase subunit I (COI)
+            gene, partial cds; mitochondrial.
+ACCESSION   HQ611138
+VERSION     HQ611138.1
+KEYWORDS    .
+SOURCE      mitochondrion Thunnus obesus (bigeye tuna)
+  ORGANISM  Thunnus obesus
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Actinopterygii; Neopterygii; Teleostei; Neoteleostei;
+            Acanthomorphata; Pelagiaria; Scombriformes; Scombridae; Thunnus.
+REFERENCE   1  (bases 1 to 657)
+  AUTHORS   Cawthorn,D.M., Steinman,H.A. and Corli Witthuhn,R.
+  TITLE     Establishment of a mitochondrial DNA sequence database for the
+            identification of fish species commercially available in South
+            Africa
+  JOURNAL   Mol Ecol Resour 11 (6), 979-991 (2011)
+   PUBMED   21689383
+REFERENCE   2  (bases 1 to 657)
+  AUTHORS   Cawthorn,D.M.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (15-NOV-2010) Department of Food Science, University of
+            Stellenbosch, C/O Hammanshand & Helshoogte Road, Stellenbosch,
+            Western Cape 7600, South Africa
+FEATURES             Location/Qualifiers
+     source          1..657
+                     /organism="Thunnus obesus"
+                     /organelle="mitochondrion"
+                     /mol_type="genomic DNA"
+                     /specimen_voucher="09016A"
+                     /db_xref="taxon:8241"
+                     /tissue_type="muscle tissue"
+                     /geo_loc_name="South Africa"
+                     /collection_date="14-Jul-2009"
+                     /collected_by="Donna Cawthorn"
+                     /identified_by="Zibi Ferreira"
+                     /PCR_primers="fwd_seq:
+                     tgtaaaacgacggccagtcgactaatcataaagatatcggcac, rev_seq:
+                     caggaaacagctatgacacctcagggtgtccgaaraaycaraa"
+     gene            <1..>657
+                     /gene="COI"
+     CDS             <1..>657
+                     /gene="COI"
+                     /codon_start=1
+                     /transl_table=2
+                     /product="cytochrome oxidase subunit I"
+                     /protein_id="ADT70769.1"
+                     /translation="TLYLVFGAWAGMVGTALSLLIRAELSQPGALLGDDQIYNVIVTA
+                     HAFVMIFFMVMPIMIGGFGNWLIPLMIGAPDMAFPRMNNMSFWLLPPSFLLLLASSGV
+                     EAGAGTGWTVYPPLAGNLAHAGASVDLTIFSLHLAGVSSILGAINFITTIINMKPAAI
+                     SQYQTPLFVWAVLITAVLLLLSLPVLAAGITMLLTDRNLNTTFFDPAGGGDPILYQHL
+                     F"
+ORIGIN      
+        1 accctctatc tagtattcgg tgcatgagct ggaatagttg gcacggcctt aagcttgctc
+       61 atccgagctg aactaagcca accaggtgcc cttcttgggg acgaccagat ctacaatgta
+      121 atcgttacgg cccatgcctt cgtaatgatt ttctttatag taataccaat tatgattgga
+      181 ggatttggaa actgacttat tcctctaatg atcggagccc ccgacatggc attcccacga
+      241 atgaacaaca tgagcttctg actccttccc ccctctttcc ttctgctcct agcttcttca
+      301 ggagttgagg ctggagccgg aaccggttga acagtctacc ctccccttgc cggcaacctg
+      361 gcccacgcag gggcatcagt tgacctaact attttctcac tccacttagc aggggtttcc
+      421 tcaattcttg gggcaattaa cttcatcaca acaattatca atatgaaacc tgcagctatt
+      481 tctcagtatc aaacaccact gtttgtatga gctgtactaa ttacagctgt tcttctccta
+      541 ctttcccttc cagtccttgc cgctggtatt acaatgctcc ttacagaccg aaacctaaat
+      601 acaaccttct tcgaccctgc aggaggggga gacccaatcc tttaccaaca cctattc
+//
+
+LOCUS       KU168631                 621 bp    DNA     linear   VRT 14-APR-2016
+DEFINITION  Thunnus obesus isolate Br83 cytochrome oxidase subunit I (COI)
+            gene, partial cds; mitochondrial.
+ACCESSION   KU168631
+VERSION     KU168631.1
+KEYWORDS    .
+SOURCE      mitochondrion Thunnus obesus (bigeye tuna)
+  ORGANISM  Thunnus obesus
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Actinopterygii; Neopterygii; Teleostei; Neoteleostei;
+            Acanthomorphata; Pelagiaria; Scombriformes; Scombridae; Thunnus.
+REFERENCE   1  (bases 1 to 621)
+  AUTHORS   Vandamme,S.G., Griffiths,A.M., Taylor,S.A., Di Muri,C.,
+            Hankard,E.A., Towne,J.A., Watson,M. and Mariani,S.
+  TITLE     Sushi barcoding in the UK: another kettle of fish
+  JOURNAL   PeerJ 4, E1891 (2016)
+   PUBMED   27069819
+REFERENCE   2  (bases 1 to 621)
+  AUTHORS   Vandamme,S.G. and Mariani,S.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (26-OCT-2015) Fisheries, ILVO, Ankerstraat 1, Oostende,
+            West-Vlaanderen 8400, Belgium
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..621
+                     /organism="Thunnus obesus"
+                     /organelle="mitochondrion"
+                     /mol_type="genomic DNA"
+                     /isolate="Br83"
+                     /db_xref="taxon:8241"
+                     /geo_loc_name="United Kingdom"
+                     /collected_by="University of Salford"
+     gene            <1..>621
+                     /gene="COI"
+     CDS             <1..>621
+                     /gene="COI"
+                     /codon_start=2
+                     /transl_table=2
+                     /product="cytochrome oxidase subunit I"
+                     /protein_id="AMT84251.1"
+                     /translation="LIRAELSQPGALLGDDQIYNVIVTAHAFVMIFFMVMPIMIGGFG
+                     NWLIPLMIGAPDMAFPRMNNMSFWLLPPSFLLLLASSGVEAGAGTGWTVYPPLAGNLA
+                     HAGASVDLTIFSLHLAGVSSILGAINFITTIINMKPAAISQYQTPLFVWAVLITAVLL
+                     LLSLPVLAAGITMLLTDRNLNTTFFDPAGGGDPILYQHLFWFFGPPG"
+ORIGIN      
+        1 gctcatccga gctgaactaa gccaaccagg tgcccttctt ggggacgacc agatctacaa
+       61 tgtaatcgtt acggcccatg ccttcgtaat gattttcttt atagtaatac caattatgat
+      121 tggaggattt ggaaactgac ttattcctct aatgatcgga gcccccgaca tggcattccc
+      181 acgaatgaac aacatgagct tctgactcct tcccccctct ttccttctgc ttctagcttc
+      241 ttcaggagtt gaggctggag ccggaaccgg ttgaacagta taccctcccc ttgccggcaa
+      301 cctggcccac gcaggggcat cagttgacct aactattttc tcactgcact tagcaggggt
+      361 ttcctcaatt cttggggcaa ttaacttcat cacaacaatc atcaatatga aacctgcagc
+      421 tatttctcag tatcaaacac cactgtttgt atgagctgta ctaattacag ctgttcttct
+      481 cctactttcc cttccagtcc ttgccgctgg tattacaatg ctccttacag accgaaacct
+      541 aaatacaacc ttcttcgacc ctgcaggagg gggagaccca atcctttacc aacacctatt
+      601 ctgattcttc ggcccccctg g
+//
+
+LOCUS       GU451787                 655 bp    DNA     linear   VRT 11-FEB-2016
+DEFINITION  Thunnus obesus isolate JHL441 cytochrome oxidase subunit 1 (cox1)
+            gene, partial cds; mitochondrial.
+ACCESSION   GU451787
+VERSION     GU451787.1
+KEYWORDS    .
+SOURCE      mitochondrion Thunnus obesus (bigeye tuna)
+  ORGANISM  Thunnus obesus
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Actinopterygii; Neopterygii; Teleostei; Neoteleostei;
+            Acanthomorphata; Pelagiaria; Scombriformes; Scombridae; Thunnus.
+REFERENCE   1  (bases 1 to 655)
+  AUTHORS   Lowenstein,J.H., Burger,J., Jeitner,C.W., Amato,G.,
+            Kolokotronis,S.O. and Gochfeld,M.
+  TITLE     DNA barcodes reveal species-specific mercury levels in tuna sushi
+            that pose a health risk to consumers
+  JOURNAL   Biol. Lett. 6 (5), 692-695 (2010)
+   PUBMED   20410032
+REFERENCE   2  (bases 1 to 655)
+  AUTHORS   Lowenstein,J.H., Burger,J., Jeitner,C.W., Kolokotronis,S.-O.,
+            Amato,G. and Gochfeld,M.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (13-JAN-2010) Sackler Institute for Comparative Genomics,
+            American Museum of Natural History, Central Park West at
+            Seventy-Ninth, New York, NY 10024, USA
+FEATURES             Location/Qualifiers
+     source          1..655
+                     /organism="Thunnus obesus"
+                     /organelle="mitochondrion"
+                     /mol_type="genomic DNA"
+                     /isolate="JHL441"
+                     /db_xref="taxon:8241"
+     gene            <1..>655
+                     /gene="cox1"
+     CDS             <1..>655
+                     /gene="cox1"
+                     /codon_start=2
+                     /transl_table=2
+                     /product="cytochrome oxidase subunit 1"
+                     /protein_id="ADI59723.1"
+                     /translation="LYLVFGAWAGMVGTALSLLIRAELSQPGALLGDDQIYNVIVTAH
+                     AFVMIFFMVMPIMIGGFGNWLIPLMIGAPDMAFPRMNNMSFWLLPPSFLLLLASSGVE
+                     AGAGTGWTVYPPLAGNLAHAGASVDLTIFSLHLAGVSSILGAINFITTIINMKPAAIS
+                     QYQTPLFVWAVLITAVLLLLSLPVLAAGITMLLTDRNLNTTFFDPAGGGDPILYQHLF
+                     "
+ORIGIN      
+        1 cctctatcta gtattcggtg catgagctgg aatagttggc acggccttaa gcttgctcat
+       61 ccgagctgaa ctaagccaac caggtgccct tcttggggac gaccagatct acaatgtaat
+      121 cgttacggcc catgccttcg taatgatttt ctttatagta ataccaatta tgattggagg
+      181 atttggaaac tgacttattc ctctaatgat cggagccccc gacatggcat tcccacgaat
+      241 gaacaacatg agcttctgac tccttccccc ctctttcctt ctgcttctag cttcttcagg
+      301 agttgaggct ggagccggaa ccggttgaac agtctaccct ccccttgccg gcaacctggc
+      361 ccacgcaggg gcatcagttg acctaactat tttctcactg cacttagcag gggtttcctc
+      421 aattcttggg gcaattaact tcatcacaac aattatcaat atgaaacctg cagctatttc
+      481 tcagtatcaa acaccactgt ttgtatgagc tgtactaatt acagctgttc ttctcctact
+      541 ttcccttcca gtccttgccg ctggtattac aatgctcctt acagaccgaa acctaaatac
+      601 aaccttcttc gaccctgcag gagggggaga cccaatcctt taccaacacc tattc
+//
+
+LOCUS       GU451783                 655 bp    DNA     linear   VRT 11-FEB-2016
+DEFINITION  Thunnus obesus isolate JHL437 cytochrome oxidase subunit 1 (cox1)
+            gene, partial cds; mitochondrial.
+ACCESSION   GU451783
+VERSION     GU451783.1
+KEYWORDS    .
+SOURCE      mitochondrion Thunnus obesus (bigeye tuna)
+  ORGANISM  Thunnus obesus
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Actinopterygii; Neopterygii; Teleostei; Neoteleostei;
+            Acanthomorphata; Pelagiaria; Scombriformes; Scombridae; Thunnus.
+REFERENCE   1  (bases 1 to 655)
+  AUTHORS   Lowenstein,J.H., Burger,J., Jeitner,C.W., Amato,G.,
+            Kolokotronis,S.O. and Gochfeld,M.
+  TITLE     DNA barcodes reveal species-specific mercury levels in tuna sushi
+            that pose a health risk to consumers
+  JOURNAL   Biol. Lett. 6 (5), 692-695 (2010)
+   PUBMED   20410032
+REFERENCE   2  (bases 1 to 655)
+  AUTHORS   Lowenstein,J.H., Burger,J., Jeitner,C.W., Kolokotronis,S.-O.,
+            Amato,G. and Gochfeld,M.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (13-JAN-2010) Sackler Institute for Comparative Genomics,
+            American Museum of Natural History, Central Park West at
+            Seventy-Ninth, New York, NY 10024, USA
+FEATURES             Location/Qualifiers
+     source          1..655
+                     /organism="Thunnus obesus"
+                     /organelle="mitochondrion"
+                     /mol_type="genomic DNA"
+                     /isolate="JHL437"
+                     /db_xref="taxon:8241"
+     gene            <1..>655
+                     /gene="cox1"
+     CDS             <1..>655
+                     /gene="cox1"
+                     /codon_start=2
+                     /transl_table=2
+                     /product="cytochrome oxidase subunit 1"
+                     /protein_id="ADI59719.1"
+                     /translation="LYLVFGAWAGMVGTALSLLIRAELSQPGALLGDDQIYNVIVTAH
+                     AFVMIFFMVMPIMIGGFGNWLIPLMIGAPDMAFPRMNNMSFWLLPPSFLLLLASSGVE
+                     AGAGTGWTVYPPLAGNLAHAGASVDLTIFSLHLAGVSSILGAINFITTIINMKPAAIS
+                     QYQTPLFVWAVLITAVLLLLSLPVLAAGITMLLTDRNLNTTFFDPAGGGDPILYQHLF
+                     "
+ORIGIN      
+        1 cctctatcta gtattcggtg catgagctgg aatagttggc acggccttaa gcttgctcat
+       61 ccgagctgaa ctaagccaac caggtgccct tcttggggac gaccagatct acaatgtaat
+      121 cgttacggcc catgccttcg taatgatttt ctttatagta ataccaatta tgattggagg
+      181 atttggaaac tgacttattc ctctaatgat cggagccccc gacatggcat tcccacgaat
+      241 gaacaacatg agcttctgac tccttccccc ctctttcctt ctgcttctag cttcttcagg
+      301 agttgaggct ggagccggaa ccggttgaac agtataccct ccccttgccg gcaacctggc
+      361 ccacgcaggg gcatcagttg acctaactat tttctcactg cacttagcag gggtttcctc
+      421 aattcttggg gcaattaact tcatcacaac aattatcaat atgaaacctg cagctatttc
+      481 tcagtatcaa acaccactgt ttgtatgagc tgtactaatt acagctgttc ttctcctact
+      541 ttcccttcca gtccttgccg ctggtattac aatgctcctt acagaccgaa acctaaatac
+      601 aaccttcttc gaccctgcag gagggggaga cccaatcctt taccaacacc tattc
+//
+

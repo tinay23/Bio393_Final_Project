@@ -1,0 +1,501 @@
+LOCUS       MW714740                 654 bp    DNA     linear   VRT 13-MAR-2021
+DEFINITION  Thunnus thynnus isolate FC1T cytochrome c oxidase subunit I (COX1)
+            gene, partial cds; mitochondrial.
+ACCESSION   MW714740
+VERSION     MW714740.1
+KEYWORDS    .
+SOURCE      mitochondrion Thunnus thynnus (Atlantic bluefin tuna)
+  ORGANISM  Thunnus thynnus
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Actinopterygii; Neopterygii; Teleostei; Neoteleostei;
+            Acanthomorphata; Pelagiaria; Scombriformes; Scombridae; Thunnus.
+REFERENCE   1  (bases 1 to 654)
+  AUTHORS   Pappalardo,A.M., Raffa,A., Calogero,G.S. and Ferrito,V.
+  TITLE     Geographic pattern of sushi product misdescription in Italy - a
+            crosstalk between citizen science and DNA barcoding
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 654)
+  AUTHORS   Pappalardo,A.M., Raffa,A., Calogero,G.S. and Ferrito,V.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (08-MAR-2021) Biological, Geological and Environmental
+            Sciences, University od Catania, Via Androne, 81, Catania 95124,
+            Italy
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..654
+                     /organism="Thunnus thynnus"
+                     /organelle="mitochondrion"
+                     /mol_type="genomic DNA"
+                     /isolate="FC1T"
+                     /db_xref="taxon:8237"
+     gene            <1..>654
+                     /gene="COX1"
+     CDS             <1..>654
+                     /gene="COX1"
+                     /codon_start=1
+                     /transl_table=2
+                     /product="cytochrome c oxidase subunit I"
+                     /protein_id="QSQ86026.1"
+                     /translation="LYLVFGAWAGMVGTALSLLIRAELSQPGALLGDDQIYNVIVTAH
+                     AFVMIFFMVMPIMIGGFGNWLNPLMIGAPDMAFPRMNNMSFWLLPPSFLLLLASSGVE
+                     AGAGTGWTVYPPLAGNLAHAGASVDLTIISLHLAGFSSILGAINFITTIINMKPAAIS
+                     QYQTPLFVWAVLITAVLLLLSLPVLAAGITMLLTDRNLNTTFFDPAGGGDPILYQHLF
+                     "
+ORIGIN      
+        1 ctctatctag tattcggtgc atgagctgga atagttggca cggccttaag cttgctcatc
+       61 cgagctgaac taagccaacc aggtgccctt cttggggacg accagatcta caatgtaatc
+      121 gttacggccc atgccttcgt aatgattttc tttatagtaa taccaattat gattggagga
+      181 tttggaaact gacttaatcc tctaatgatc ggagcccccg acatggcatt cccacgaatg
+      241 aacaacatga gcttctgact ccttccccct tctttccttc tgctcctagc ttcttcagga
+      301 gttgaggctg gagccggaac cggttgaaca gtctaccctc cccttgccgg caacctagcc
+      361 cacgcagggg catcagttga cctaactatt atctcacttc acttagcagg gttttcctca
+      421 attcttgggg caattaattt catcacaaca attatcaata tgaaacctgc agctatttct
+      481 cagtatcaaa caccactgtt tgtatgagct gtactaatta cggctgttct tctcctactt
+      541 tcccttccag tccttgccgc tggtattaca atgctcctta cagaccgaaa cctaaataca
+      601 accttcttcg accctgcagg agggggagac ccaatccttt accaacacct attc
+//
+
+LOCUS       MW714736                 654 bp    DNA     linear   VRT 13-MAR-2021
+DEFINITION  Thunnus thynnus isolate VI1T cytochrome c oxidase subunit I (COX1)
+            gene, partial cds; mitochondrial.
+ACCESSION   MW714736
+VERSION     MW714736.1
+KEYWORDS    .
+SOURCE      mitochondrion Thunnus thynnus (Atlantic bluefin tuna)
+  ORGANISM  Thunnus thynnus
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Actinopterygii; Neopterygii; Teleostei; Neoteleostei;
+            Acanthomorphata; Pelagiaria; Scombriformes; Scombridae; Thunnus.
+REFERENCE   1  (bases 1 to 654)
+  AUTHORS   Pappalardo,A.M., Raffa,A., Calogero,G.S. and Ferrito,V.
+  TITLE     Geographic pattern of sushi product misdescription in Italy - a
+            crosstalk between citizen science and DNA barcoding
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 654)
+  AUTHORS   Pappalardo,A.M., Raffa,A., Calogero,G.S. and Ferrito,V.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (08-MAR-2021) Biological, Geological and Environmental
+            Sciences, University od Catania, Via Androne, 81, Catania 95124,
+            Italy
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..654
+                     /organism="Thunnus thynnus"
+                     /organelle="mitochondrion"
+                     /mol_type="genomic DNA"
+                     /isolate="VI1T"
+                     /db_xref="taxon:8237"
+     gene            <1..>654
+                     /gene="COX1"
+     CDS             <1..>654
+                     /gene="COX1"
+                     /codon_start=1
+                     /transl_table=2
+                     /product="cytochrome c oxidase subunit I"
+                     /protein_id="QSQ86022.1"
+                     /translation="LYLVFGAWAGMVGTALSLLIRAELSQPGALLGDDQIYNVIVTAH
+                     AFVMIFFMVMPIMIGGFGNCLIPLMIGAPDMAFPRMNNMSFWVLPPSFLLLLASSGVE
+                     AGAGTGWTVYPPLAGNLAHAGASVGLTIFSLHLAGVSSILGAINFMTTIINLKPAAIS
+                     QYQTPLFVWAVLITAVLLLLSLPVLAAGITMLLTDRNLNTTFFDPAGGGDPILYQHLF
+                     "
+ORIGIN      
+        1 ctctatctag tattcggtgc atgagctgga atagttggca cggccttaag cttgctcatc
+       61 cgagctgaac taagccaacc aggtgccctt cttggggacg accagatcta caatgtaatc
+      121 gttacggccc atgccttcgt aatgattttc tttatagtaa taccaattat gattggagga
+      181 tttggaaact gtcttattcc tctaatgatc ggagcccccg acatggcatt cccacgaatg
+      241 aacaacatga gcttctgagt ccttccccct tctttccttc tgctcctagc ttcttcagga
+      301 gttgaggctg gagccggaac cggttgaaca gtctaccctc ctcttgccgg caacctagcc
+      361 cacgcagggg catcagttgg cctaactatt ttctcacttc acttagcggg ggtttcctca
+      421 attcttgggg caattaactt cataacaaca attatcaatt tgaaacctgc agctatttct
+      481 cagtatcaaa caccactgtt tgtatgagct gtactaatta cagctgttct tctcctactt
+      541 tcccttccag ttcttgccgc tggtattaca atgctcctta cagaccgaaa cctaaataca
+      601 accttcttcg accctgcagg agggggagac ccaatccttt accaacacct attc
+//
+
+LOCUS       KU168658                 641 bp    DNA     linear   VRT 14-APR-2016
+DEFINITION  Thunnus thynnus isolate TA11 cytochrome oxidase subunit I (COI)
+            gene, partial cds; mitochondrial.
+ACCESSION   KU168658
+VERSION     KU168658.1
+KEYWORDS    .
+SOURCE      mitochondrion Thunnus thynnus (Atlantic bluefin tuna)
+  ORGANISM  Thunnus thynnus
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Actinopterygii; Neopterygii; Teleostei; Neoteleostei;
+            Acanthomorphata; Pelagiaria; Scombriformes; Scombridae; Thunnus.
+REFERENCE   1  (bases 1 to 641)
+  AUTHORS   Vandamme,S.G., Griffiths,A.M., Taylor,S.A., Di Muri,C.,
+            Hankard,E.A., Towne,J.A., Watson,M. and Mariani,S.
+  TITLE     Sushi barcoding in the UK: another kettle of fish
+  JOURNAL   PeerJ 4, E1891 (2016)
+   PUBMED   27069819
+REFERENCE   2  (bases 1 to 641)
+  AUTHORS   Vandamme,S.G. and Mariani,S.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (26-OCT-2015) Fisheries, ILVO, Ankerstraat 1, Oostende,
+            West-Vlaanderen 8400, Belgium
+COMMENT     ##Assembly-Data-START##
+            Sequencing Technology :: Sanger dideoxy sequencing
+            ##Assembly-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..641
+                     /organism="Thunnus thynnus"
+                     /organelle="mitochondrion"
+                     /mol_type="genomic DNA"
+                     /isolate="TA11"
+                     /db_xref="taxon:8237"
+                     /geo_loc_name="United Kingdom"
+                     /collected_by="University of Salford"
+     gene            <1..>641
+                     /gene="COI"
+     CDS             <1..>641
+                     /gene="COI"
+                     /codon_start=1
+                     /transl_table=2
+                     /product="cytochrome oxidase subunit I"
+                     /protein_id="AMT84278.1"
+                     /translation="CMSWMVGTALSLLIRAELSQPGALLGDDQIYNVIVTAHAFVMIF
+                     FMVMPIMIGGFGNWLIPLMIGAPDMAFPRMNNMSFWLLPPSFLLLLASSGVEAGAGTG
+                     WTVYPPLAGNLAHAGASVDLTIFSLHLAGVSSILGAINFITTIINMKPAAISQYQTPL
+                     FVWAVLITAVLLLLSLPVLAAGITMLLTDRNLNTTFFDPAGGGDPILYQHLFW"
+ORIGIN      
+        1 tgcatgagct ggatagttgg cacggcctta agcttgctca tccgagctga actaagccaa
+       61 ccaggtgccc ttcttgggga cgaccagatc tacaatgtaa tcgttacggc ccatgccttc
+      121 gtaatgattt tctttatagt aataccaatt atgattggag gatttggaaa ctgacttatt
+      181 cctctaatga tcggagcccc cgacatggca ttcccacgaa tgaacaacat gagcttctga
+      241 ctccttcctc cctctttcct tctgctccta gcttcttcag gagttgaggc tggagccgga
+      301 accggttgaa cagtctaccc tccccttgcc ggcaacctag cccacgcagg ggcatcagtt
+      361 gacctaacta ttttctcact tcacttagca ggggtttcct caattcttgg ggcaattaac
+      421 ttcatcacaa caattatcaa tatgaaacct gcagccatct ctcaatatca aacaccactg
+      481 tttgtatgag ctgtactaat tacagctgtt cttcttctac tttcccttcc agtccttgcc
+      541 gctggtatta caatgctcct tacagaccga aacctaaata caaccttctt cgaccctgca
+      601 ggagggggag acccaatcct ttaccagcat ctattctgat t
+//
+
+LOCUS       KT003921                 631 bp    DNA     linear   VRT 11-FEB-2016
+DEFINITION  Thunnus thynnus isolate 133.1 cytochrome oxidase subunit 1 (CO1)
+            gene, partial cds; mitochondrial.
+ACCESSION   KT003921
+VERSION     KT003921.1
+KEYWORDS    .
+SOURCE      mitochondrion Thunnus thynnus (Atlantic bluefin tuna)
+  ORGANISM  Thunnus thynnus
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Actinopterygii; Neopterygii; Teleostei; Neoteleostei;
+            Acanthomorphata; Pelagiaria; Scombriformes; Scombridae; Thunnus.
+REFERENCE   1  (bases 1 to 631)
+  AUTHORS   Puncher,G.N., Arrizabalaga,H., Alemany,F., Cariani,A., Oray,I.K.,
+            Karakulak,F.S., Basilone,G., Cuttitta,A., Mazzola,S. and Tinti,F.
+  TITLE     Molecular Identification of Atlantic Bluefin Tuna (Thunnus thynnus,
+            Scombridae) Larvae and Development of a DNA Character-Based
+            Identification Key for Mediterranean Scombrids
+  JOURNAL   PLoS ONE 10 (7), E0130407 (2015)
+   PUBMED   26147931
+REFERENCE   2  (bases 1 to 631)
+  AUTHORS   Puncher,G.N.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (02-JUN-2015) Department of Biological, Geological and
+            Environmental Sciences, University of Bologna, Via Sant' Alberto
+            163, Ravenna, Emilia Romagna 48123, Italy
+FEATURES             Location/Qualifiers
+     source          1..631
+                     /organism="Thunnus thynnus"
+                     /organelle="mitochondrion"
+                     /mol_type="genomic DNA"
+                     /isolate="133.1"
+                     /isolation_source="Strait of Sicily"
+                     /db_xref="taxon:8237"
+                     /collection_date="2012"
+                     /PCR_primers="fwd_name: fish f2, fwd_seq:
+                     tcgactaatcataaagatatcggcac, rev_name: fish r2, rev_seq:
+                     acttcagggtgaccgaagaatcagaa"
+     gene            <1..>631
+                     /gene="CO1"
+     CDS             <1..>631
+                     /gene="CO1"
+                     /EC_number="1.9.3.1"
+                     /codon_start=1
+                     /transl_table=2
+                     /product="cytochrome oxidase subunit 1"
+                     /protein_id="AKV72151.1"
+                     /translation="VGTALSLLIRAELSQPGALLGDDQIYNVIVTAHAFVMIFFMVMP
+                     IMIGGFGNWLIPLMIGAPDMAFPRMNNMSFWLLPPSFLLLLASSGVEAGAGTGWTVYP
+                     PLAGNLAHAGASVDLTIFSLHLAGVSSILGAINFITTIINMKPAAISQYQTPLFVWAV
+                     LITAVLLLLSLPVLAAGITMLLTDRNLNTTFFDPAGGGDPILYQHLFWFF"
+ORIGIN      
+        1 gttggcacgg ccttaagctt gctcatccga gctgaactaa gccaaccagg tgcccttctt
+       61 ggggacgacc agatctacaa tgtaatcgtt acggcccatg ccttcgtaat gattttcttt
+      121 atagtaatac caattatgat tggaggattt ggaaactgac ttattcctct aatgatcgga
+      181 gcccccgaca tggcattccc gcgaatgaac aacatgagct tctgactcct tcccccttct
+      241 ttccttctgc tcctagcttc ttcaggagtt gaggctggag ccggaaccgg ttgaacagtc
+      301 taccctcccc ttgccggcaa cctagcccac gcaggggcat cagttgacct aactattttc
+      361 tcacttcact tagcgggggt ttcctcaatt cttggggcaa ttaacttcat cacaacaatt
+      421 atcaatatga aacctgcagc tatttctcag tatcaaacac cactgtttgt atgagctgta
+      481 ctaattacag ctgttcttct cctactttcc cttccagtcc ttgccgctgg tattacaatg
+      541 ctccttacag accgaaacct aaatacaacc ttcttcgacc ctgcaggagg gggagaccca
+      601 atcctttacc aacacctatt ctgattcttc g
+//
+
+LOCUS       KT003913                 629 bp    DNA     linear   VRT 11-FEB-2016
+DEFINITION  Thunnus thynnus isolate 20_D3 cytochrome oxidase subunit 1 (CO1)
+            gene, partial cds; mitochondrial.
+ACCESSION   KT003913
+VERSION     KT003913.1
+KEYWORDS    .
+SOURCE      mitochondrion Thunnus thynnus (Atlantic bluefin tuna)
+  ORGANISM  Thunnus thynnus
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Actinopterygii; Neopterygii; Teleostei; Neoteleostei;
+            Acanthomorphata; Pelagiaria; Scombriformes; Scombridae; Thunnus.
+REFERENCE   1  (bases 1 to 629)
+  AUTHORS   Puncher,G.N., Arrizabalaga,H., Alemany,F., Cariani,A., Oray,I.K.,
+            Karakulak,F.S., Basilone,G., Cuttitta,A., Mazzola,S. and Tinti,F.
+  TITLE     Molecular Identification of Atlantic Bluefin Tuna (Thunnus thynnus,
+            Scombridae) Larvae and Development of a DNA Character-Based
+            Identification Key for Mediterranean Scombrids
+  JOURNAL   PLoS ONE 10 (7), E0130407 (2015)
+   PUBMED   26147931
+REFERENCE   2  (bases 1 to 629)
+  AUTHORS   Puncher,G.N.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (02-JUN-2015) Department of Biological, Geological and
+            Environmental Sciences, University of Bologna, Via Sant' Alberto
+            163, Ravenna, Emilia Romagna 48123, Italy
+FEATURES             Location/Qualifiers
+     source          1..629
+                     /organism="Thunnus thynnus"
+                     /organelle="mitochondrion"
+                     /mol_type="genomic DNA"
+                     /isolate="20_D3"
+                     /isolation_source="Strait of Sicily"
+                     /db_xref="taxon:8237"
+                     /collection_date="2012"
+                     /PCR_primers="fwd_name: fish f2, fwd_seq:
+                     tcgactaatcataaagatatcggcac, rev_name: fish r2, rev_seq:
+                     acttcagggtgaccgaagaatcagaa"
+     gene            <1..>629
+                     /gene="CO1"
+     CDS             <1..>629
+                     /gene="CO1"
+                     /EC_number="1.9.3.1"
+                     /codon_start=2
+                     /transl_table=2
+                     /product="cytochrome oxidase subunit 1"
+                     /protein_id="AKV72143.1"
+                     /translation="GTALSLLIRAESSQPGALLGDDQIYNVIVTAHAFVMIFFMVMPI
+                     MIGGFGNWLIPLMIGAPDMAFPRMNNMSFWLLPPSFLLLLASSGVEAGAGTGWTVYPP
+                     LAGNLAHAGASVDLTIFSLHLAGVSSILGGINFFTTIINMKPAAISQYQTPLFVWAVL
+                     ITAVLLLLSLPVLAAGITMLLTDRNLNTTFFDPAGGGDPLLYHHLFWFF"
+ORIGIN      
+        1 tggcacggcc ttaagcttgc tcatccgagc tgaatcgagc caaccaggtg cccttcttgg
+       61 ggacgaccag atctacaatg taatcgttac ggcccatgcc ttcgtaatga ttttctttat
+      121 agtaatacca attatgattg gaggatttgg aaactgactt attcctctaa tgatcggagc
+      181 ccccgacatg gcattcccac gaatgaacaa catgagcttc tgactccttc ccccttcttt
+      241 ccttctgctc ctagcttctt caggagttga ggctggagcc ggaaccggtt gaacagtcta
+      301 ccctcccctt gccggcaacc tagcccacgc aggggcatca gttgacctaa ctattttctc
+      361 acttcactta gcgggggttt cctccattct tgggggaatt aacttcttca caacaattat
+      421 caatatgaaa cctgcagcta tttctcagta tcaaacacca ctgtttgtat gagctgtact
+      481 aattacagct gttcttctcc tactttccct tccagtcctt gccgctggta ttacaatgct
+      541 ccttacagac cgaaacctaa atacaacctt cttcgaccct gcaggagggg gagacccact
+      601 cctttatcac cacctattct gattcttcg
+//
+
+LOCUS       KT003910                 631 bp    DNA     linear   VRT 11-FEB-2016
+DEFINITION  Thunnus thynnus isolate 8.H1 cytochrome oxidase subunit 1 (CO1)
+            gene, partial cds; mitochondrial.
+ACCESSION   KT003910
+VERSION     KT003910.1
+KEYWORDS    .
+SOURCE      mitochondrion Thunnus thynnus (Atlantic bluefin tuna)
+  ORGANISM  Thunnus thynnus
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Actinopterygii; Neopterygii; Teleostei; Neoteleostei;
+            Acanthomorphata; Pelagiaria; Scombriformes; Scombridae; Thunnus.
+REFERENCE   1  (bases 1 to 631)
+  AUTHORS   Puncher,G.N., Arrizabalaga,H., Alemany,F., Cariani,A., Oray,I.K.,
+            Karakulak,F.S., Basilone,G., Cuttitta,A., Mazzola,S. and Tinti,F.
+  TITLE     Molecular Identification of Atlantic Bluefin Tuna (Thunnus thynnus,
+            Scombridae) Larvae and Development of a DNA Character-Based
+            Identification Key for Mediterranean Scombrids
+  JOURNAL   PLoS ONE 10 (7), E0130407 (2015)
+   PUBMED   26147931
+REFERENCE   2  (bases 1 to 631)
+  AUTHORS   Puncher,G.N.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (02-JUN-2015) Department of Biological, Geological and
+            Environmental Sciences, University of Bologna, Via Sant' Alberto
+            163, Ravenna, Emilia Romagna 48123, Italy
+FEATURES             Location/Qualifiers
+     source          1..631
+                     /organism="Thunnus thynnus"
+                     /organelle="mitochondrion"
+                     /mol_type="genomic DNA"
+                     /isolate="8.H1"
+                     /isolation_source="Strait of Sicily"
+                     /db_xref="taxon:8237"
+                     /collection_date="2012"
+                     /PCR_primers="fwd_name: fish f2, fwd_seq:
+                     tcgactaatcataaagatatcggcac, rev_name: fish r2, rev_seq:
+                     acttcagggtgaccgaagaatcagaa"
+     gene            <1..>631
+                     /gene="CO1"
+     CDS             <1..>631
+                     /gene="CO1"
+                     /EC_number="1.9.3.1"
+                     /codon_start=1
+                     /transl_table=2
+                     /product="cytochrome oxidase subunit 1"
+                     /protein_id="AKV72140.1"
+                     /translation="VGTALSLLIRAELSQPGALLGDDQIYNVIVTAHAFVMIFFMVMP
+                     IMIGGFGNWLIPLMIGAPDMAFPRMNNMSFWLLPPSFLLLLASSGVEAGAGTGWTVYP
+                     PLAGNLAHAGASVDLTIFSLHLAGVSSILGAINFITTIINMKPAAISQYQTPLFVWAV
+                     LITAVLLLLSLPVLAAGITMLLTDRNLNTTFFDPAGGGDPILYQHLFWFF"
+ORIGIN      
+        1 gttggcacgg ccttaagctt gctcatccga gctgaactaa gccaaccagg tgcccttctt
+       61 ggggacgacc agatctacaa tgtaatcgtt acggcccatg ccttcgtaat gattttcttt
+      121 atagtaatac caattatgat tggaggattt ggaaactgac ttattcctct aatgatcgga
+      181 gcccccgaca tggcattccc acgaatgaac aacatgagct tctgactcct tcccccttct
+      241 ttccttctgc tcctagcttc ttcaggagtt gaggctggag ccggaaccgg ttgaacagtc
+      301 taccctcccc ttgccggcaa cctagcccac gcaggggcat cagttgacct aactattttc
+      361 tcacttcact tagcgggggt ttcctcaatt cttggggcaa ttaacttcat cacaacaatt
+      421 atcaatatga aacctgcagc tatttctcag tatcaaacac cactgtttgt atgagctgta
+      481 ctaattacag ctgttcttct cctactttcc cttccagtcc ttgccgctgg tattacaatg
+      541 ctccttacag accgaaacct aaatacaacc ttcttcgacc ctgcaggagg gggagaccca
+      601 atcctttacc aacacctatt ctgattcttc g
+//
+
+LOCUS       KT003909                 631 bp    DNA     linear   VRT 11-FEB-2016
+DEFINITION  Thunnus thynnus isolate 7.G1 cytochrome oxidase subunit 1 (CO1)
+            gene, partial cds; mitochondrial.
+ACCESSION   KT003909
+VERSION     KT003909.1
+KEYWORDS    .
+SOURCE      mitochondrion Thunnus thynnus (Atlantic bluefin tuna)
+  ORGANISM  Thunnus thynnus
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Actinopterygii; Neopterygii; Teleostei; Neoteleostei;
+            Acanthomorphata; Pelagiaria; Scombriformes; Scombridae; Thunnus.
+REFERENCE   1  (bases 1 to 631)
+  AUTHORS   Puncher,G.N., Arrizabalaga,H., Alemany,F., Cariani,A., Oray,I.K.,
+            Karakulak,F.S., Basilone,G., Cuttitta,A., Mazzola,S. and Tinti,F.
+  TITLE     Molecular Identification of Atlantic Bluefin Tuna (Thunnus thynnus,
+            Scombridae) Larvae and Development of a DNA Character-Based
+            Identification Key for Mediterranean Scombrids
+  JOURNAL   PLoS ONE 10 (7), E0130407 (2015)
+   PUBMED   26147931
+REFERENCE   2  (bases 1 to 631)
+  AUTHORS   Puncher,G.N.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (02-JUN-2015) Department of Biological, Geological and
+            Environmental Sciences, University of Bologna, Via Sant' Alberto
+            163, Ravenna, Emilia Romagna 48123, Italy
+FEATURES             Location/Qualifiers
+     source          1..631
+                     /organism="Thunnus thynnus"
+                     /organelle="mitochondrion"
+                     /mol_type="genomic DNA"
+                     /isolate="7.G1"
+                     /isolation_source="Strait of Sicily"
+                     /db_xref="taxon:8237"
+                     /collection_date="2012"
+                     /PCR_primers="fwd_name: fish f2, fwd_seq:
+                     tcgactaatcataaagatatcggcac, rev_name: fish r2, rev_seq:
+                     acttcagggtgaccgaagaatcagaa"
+     gene            <1..>631
+                     /gene="CO1"
+     CDS             <1..>631
+                     /gene="CO1"
+                     /EC_number="1.9.3.1"
+                     /codon_start=1
+                     /transl_table=2
+                     /product="cytochrome oxidase subunit 1"
+                     /protein_id="AKV72139.1"
+                     /translation="VGTALSLLIRAELSQPGALLGDDQIYNVIVTAHAFVMIFFMVMP
+                     IMIGGFGNWLIPLMIGAPDMAFPRMNNMSFWLLPPSFLLLLASSGVEAGAGTGWTVYP
+                     PLAGNLAHAGASVDLTIFSLHLAGVSSILGAINFITTIINMKPAAISQYQTPLFVWAV
+                     LITAVLLLLSLPVLAAGITMLLTDRNLNTTFFDPAGGGDPILYQHLFWFF"
+ORIGIN      
+        1 gttggcacgg ccttaagctt gctcatccga gctgaactaa gccaaccagg tgcccttctt
+       61 ggggacgacc agatctacaa tgtaatcgtt acggcccatg ccttcgtaat gattttcttt
+      121 atagtaatac caattatgat tggaggattt ggaaactgac ttattcctct aatgatcgga
+      181 gcccccgaca tggcattccc acgaatgaac aacatgagct tctgactcct tcccccttct
+      241 ttccttctgc tcctagcttc ttcaggagtt gaggctgggg ccggaaccgg ttgaacagtc
+      301 taccctcccc ttgccggcaa cctagcccac gcaggggcat cagttgacct aactattttc
+      361 tcacttcact tagcgggggt ttcctcaatt cttggggcaa ttaacttcat cacaacaatt
+      421 atcaatatga aacctgcagc tatttctcag tatcaaacac cactgtttgt atgagctgta
+      481 ctaattacag ctgttcttct cctactttcc cttccagtcc ttgccgctgg tattacaatg
+      541 ctccttacag accgaaacct aaatacaacc ttcttcgacc ctgcaggagg gggagaccca
+      601 atcctttacc aacacctatt ctgattcttc g
+//
+
+LOCUS       KT074144                 629 bp    DNA     linear   VRT 11-FEB-2016
+DEFINITION  Thunnus thynnus voucher MLRV-TT2 cytochrome oxidase subunit 1 (COI)
+            gene, partial cds; mitochondrial.
+ACCESSION   KT074144
+VERSION     KT074144.1
+KEYWORDS    .
+SOURCE      mitochondrion Thunnus thynnus (Atlantic bluefin tuna)
+  ORGANISM  Thunnus thynnus
+            Eukaryota; Metazoa; Chordata; Craniata; Vertebrata; Euteleostomi;
+            Actinopterygii; Neopterygii; Teleostei; Neoteleostei;
+            Acanthomorphata; Pelagiaria; Scombriformes; Scombridae; Thunnus.
+REFERENCE   1  (bases 1 to 629)
+  AUTHORS   Puncher,G.N., Arrizabalaga,H., Alemany,F., Cariani,A., Oray,I.K.,
+            Karakulak,F.S., Basilone,G., Cuttitta,A., Mazzola,S. and Tinti,F.
+  TITLE     Molecular Identification of Atlantic Bluefin Tuna (Thunnus thynnus,
+            Scombridae) Larvae and Development of a DNA Character-Based
+            Identification Key for Mediterranean Scombrids
+  JOURNAL   PLoS ONE 10 (7), E0130407 (2015)
+   PUBMED   26147931
+REFERENCE   2  (bases 1 to 629)
+  AUTHORS   Puncher,G.N., Arrizabalaga,H., Alemany,F., Cariani,A., Oray,I.K.,
+            Karakulak,F.S., Basilone,G., Cuttitta,A., Mazzola,S. and Tinti,F.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (10-JUN-2015) Department of Biological, Geological and
+            Environmental Sciences, University of Bologna, Via Sant'Alberto
+            163, Ravenna, Emilia Romagna 48123, Italy
+FEATURES             Location/Qualifiers
+     source          1..629
+                     /organism="Thunnus thynnus"
+                     /organelle="mitochondrion"
+                     /mol_type="genomic DNA"
+                     /specimen_voucher="MLRV-TT2"
+                     /db_xref="BOLD:MLRV022-15.COI-5P"
+                     /db_xref="taxon:8237"
+                     /geo_loc_name="Italy: Strait of Sicily"
+                     /lat_lon="36.424 N 15.175 E"
+                     /collection_date="15-Jul-2008"
+                     /collected_by="IEO,OCEANA"
+                     /identified_by="Francisco Alemany"
+                     /PCR_primers="fwd_seq: tcgactaatcataaagatatcggcac,
+                     rev_seq: acttcagggtgaccgaagaatcagaa"
+     gene            <1..>629
+                     /gene="COI"
+     CDS             <1..>629
+                     /gene="COI"
+                     /codon_start=3
+                     /transl_table=2
+                     /product="cytochrome oxidase subunit 1"
+                     /protein_id="AKQ21023.1"
+                     /translation="GTALSLLIRAELSQPGALLGDDQIYNVIVTAHAFVMIFFMVMPI
+                     MIGGFGNWLIPLMIGAPDMAFPRMNNMSFWLLPPSFLLLLASSGVEAGAGTGWTVYPP
+                     LAGNLAHAGASVDLTIFSLHLAGVSSILGAINFITTIINMKPAAISQYQTPLFVWAVL
+                     ITAVLLLLSLPVLAAGITMLLTDRNLNTTFFDPAGGGDPILYQHLFWFF"
+ORIGIN      
+        1 ttggcacggc cttaagcttg ctcatccgag ctgaactaag ccaaccaggt gcccttcttg
+       61 gggacgacca gatctacaat gtaatcgtta cggcccatgc cttcgtaatg attttcttta
+      121 tagtaatacc aattatgatt ggaggatttg gaaactgact tattcctcta atgatcggag
+      181 cccccgacat ggcattccca cgaatgaaca acatgagctt ctgactcctt cccccttctt
+      241 tccttctgct cctagcttct tcaggagttg aggctggagc cggaaccggt tgaacagtct
+      301 atcctcccct tgccggcaac ctagcccacg caggggcatc agttgaccta actattttct
+      361 cacttcactt agcgggggtt tcctcaattc ttggggcaat taacttcatc acaacaatta
+      421 tcaatatgaa acctgcagct atttctcagt atcaaacacc actgtttgta tgagctgtac
+      481 taattacagc tgttcttctc ctactttccc ttccagtcct tgccgctggt attacaatgc
+      541 tccttacaga ccgaaaccta aatacaacct tcttcgaccc tgcaggaggg ggagacccaa
+      601 tcctttacca acacctattc tgattcttc
+//
+
